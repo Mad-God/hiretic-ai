@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block title %}My Resumes{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between mb-3">
+    <h2>My Resumes</h2>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#uploadModal">Add Resume</button>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Position</th>
+            <th>Uploaded On</th>
+            <th>Experience (yrs)</th>
+            <th>Technologies</th>
+            <th>Location</th>
+            <th>Format</th>
+            <th>Parsed Status</th>
+            <th>View</th>
+            <th>Primary</th> <!-- ✅ New column header -->
+        </tr>
+    </thead>
+    <tbody>
+        {% for resume in resumes %}
+        <tr>
+            <td>{{ resume.work_position }}</td>
+            <td>{{ resume.uploaded_date }}</td>
+            <td>{{ resume.years_of_experience }}</td>
+            <td>{{ resume.technologies }}</td>
+            <td>{{ resume.location }}</td>
+            <td>{{ resume.get_resume_format_display }}</td>
+            <td>{{ resume.get_parse_status_display }}</td>
+            
+            {% if resume.parse_status == "complete" %}
+            <td>
+                <a href="{% url 'resume-detail' resume.pk %}" class="btn btn-sm btn-info">Details</a>
+            </td>
+            {% elif resume.parse_status == "in_progress" %}
+            <td>Parsing...</td>
+            {% else %}
+            <td>
+                <i class="text-danger" data-bs-toggle="tooltip" data-bs-placement="top" 
+                   title="{{ resume.fail_message|default:'Parsing failed due to an unknown error.' }}">
+                    {{ resume.fail_message|default:"Parsing failed"|truncatechars:15 }}
+                </i>
+            </td>
+            {% endif %}
+            
+            <!-- ✅ New Column -->
+            <td>
+                {% if resume.is_main_resume %}
+                    <span class="badge bg-success">Primary</span>
+                {% else %}
+                    <button class="btn btn-sm btn-outline-primary set-primary-btn" 
+                            data-resume-id="{{ resume.pk }}">
+                        Set as Primary
+                    </button>
+                {% endif %}
+            </td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="9">No resumes uploaded yet.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<!-- Upload Modal (unchanged) -->
+<div class="modal fade" id="uploadModal" tabindex="-1" aria-labelledby="uploadModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="resumeUploadForm" method="post" enctype="multipart/form-data">
+        <div class="modal-header">
+          <h5 class="modal-title" id="uploadModalLabel">Upload Resume</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          {% csrf_token %}
+          <div class="mb-3">
+            <label for="file" class="form-label">Resume File</label>
+            <input type="file" name="file" class="form-control" required>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-success">Upload</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ✅ Toast Container -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+  <div id="toast" class="toast align-items-center text-bg-primary border-0" role="alert">
+    <div class="d-flex">
+      <div class="toast-body" id="toast-body"></div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById("resumeUploadForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    let formData = new FormData(this);
+
+    fetch("{% url 'resume-upload' %}", {
+        method: "POST",
+        body: formData,
+        headers: {"X-CSRFToken": "{{ csrf_token }}"}
+    })
+    .then(response => response.json())
+    .then(data => {
+        if(data.success){
+            location.reload();
+        } else {
+            alert(`Upload failed! ${data.error}`);
+        }
+    });
+});
+
+// ✅ Set as Primary Button Logic
+document.querySelectorAll(".set-primary-btn").forEach(button => {
+    button.addEventListener("click", function() {
+        const resumeId = this.dataset.resumeId;
+
+        fetch(`/career/resumes/${resumeId}/set-as-main`, {
+            method: "POST",
+            headers: {
+                "X-CSRFToken": "{{ csrf_token }}",
+                "X-Requested-With": "XMLHttpRequest"
+            }
+        })
+        .then(res => res.json())
+        .then(data => {
+            showToast(data.success ? "Resume set as primary successfully!" : "Failed to set as primary.");
+            if (data.success) setTimeout(() => location.reload(), 1500);
+        })
+        .catch(() => showToast("An error occurred while updating."));
+    });
+});
+
+// ✅ Toast Display Helper
+function showToast(message) {
+    const toastEl = document.getElementById("toast");
+    const toastBody = document.getElementById("toast-body");
+    toastBody.textContent = message;
+    const toast = new bootstrap.Toast(toastEl);
+    toast.show();
+}
+</script>
+{% endblock %}

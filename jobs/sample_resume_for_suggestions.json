@@ -1,0 +1,36 @@
+{
+   "_state": null,
+   "id": 16,
+   "user_id": 2,
+   "format": "pdf",
+   "file_path": "/Users/ssingh704/Desktop/Hiretic_AI/hiretic-ai/media/resumes/Satyam_Singh___Full_Stack___Resume_May_2024_cWsBi4u.pdf",
+   "file": "resumes/Satyam_Singh___Full_Stack___Resume_May_2024_cWsBi4u.pdf",
+   "work_position": "Data Analyst",
+   "years_of_experience": 3.5,
+   "technologies": "Python, SQL, Django, Flask, Pandas, JavaScript, HTML, Git, Airflow, AWS, Docker, CI/CD",
+   "other_attributes": {
+      "email": "stmsng2001@gmail.com",
+      "education": "Bachelor of Computer Application (Computer Science), Lucknow University, 2019-2022",
+      "companies": [
+         {
+            "name": "Uber India (via Indium Technologies)",
+            "role": "Data Analyst",
+            "duration": "Jul 2024 \u2013 Present"
+         },
+         {
+            "name": "Uvation / Cogno AI (acquired by Exotel)",
+            "role": "Platform Engineer / Software Development Engineer - Python",
+            "duration": "Apr 2022 \u2013 July 2024"
+         }
+      ],
+      "summary": "Software Engineer with 3+ years of hands-on industry experience in full-stack development, cloud platforms, and modern DevOps practices.",
+      "certifications": [],
+      "linked_profiles": {}
+   },
+   "location": "Hyderabad, India",
+   "contact_number": "+91-9214558839",
+   "parse_status": "complete",
+   "fail_message": "",
+   "uploaded_date": null,
+   "is_main_resume": true
+}

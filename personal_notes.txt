@@ -1,0 +1,106 @@
+Create a django project. Details are as follows:
+
+Models:
+    1. User
+        name
+        email
+        password
+        email_verified (BOOLEAN) will be True after email is verified
+        ** any other fields that may be required
+    
+    2. Resume
+        user (foreign key to the "User" model)
+        resume_format (CHOICES=["pdf", "image", "txt"])
+        resmu_file_path (path to the resume file)
+        resume_file (actual resume  file)
+        work_position (string)
+        years_of_experience (float)
+        technologies (string)
+        other_attributes (JSON)
+        location (string)
+        contact_number (phone number)
+
+
+    3. Job opening
+        portal (foreign key to "Job Portal" model)
+        opening_link (website link)
+        discovered_date (datetime)
+        job description (Text)
+        years_of_experience (float)
+        opening_start_date (datetime)
+        opening_end_date (datetime)
+        target_position (string)
+        location (string)
+        company (string)
+        company_headcount (integer)
+
+
+    4. Job Portal
+        name
+        integration_done (BOOLEAN)
+        integration_code (Text Field)
+
+
+    5. Recommendation
+        Job_opening (foreign key to "Job Opening" model)
+        applicant (foreign key to "User" model)
+        matched_criteria (JSON data)
+    
+    6. Scraping_run
+        user (foreign key)
+        portal (foreign key)
+        run_date (datetime), current datetime
+        results (JSON)
+        raw_results (Text)
+        keywords (Text)
+
+
+
+
+
+Applications:
+    Login module:
+        APIs:
+            login
+            signup
+            password reset
+            profile page
+            profile edit page
+
+    
+    career
+        APIs:
+            upload resume
+            view resume
+            view job portals
+            find openings in job portal
+            get customised resume suggestions
+            update resume details
+
+
+
+Features:
+    add an email verification feature on signup or email change
+    add a superuser with the crendtials:
+        email: stmsng2001@gmail.com
+        password: controlfreak
+    enable django admin page
+
+
+
+Frontend:
+    Signup page
+    email verification page
+    login page
+    password reset page
+    all job openings list view page
+        filter the job opening based on the feilds available in the model
+    
+    job details page for every individual job opening
+    job recommendations list page
+    job recommendation details page for every individual job recommendation
+
+    customised_review page for each job opening
+
+
+

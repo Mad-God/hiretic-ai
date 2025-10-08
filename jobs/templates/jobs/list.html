@@ -1,0 +1,291 @@
+{% extends 'base.html' %}
+{% block title %}Job Listings{% endblock %}
+{% block content %}
+<div class="row">
+  <div class="col-md-12">
+    <h1><i class="bi bi-list-ul"></i> Job Listings</h1>
+    <p class="lead">Discover your next career opportunity for <b>{{ job_title }} </b>in <b>{{ job_location}}</b></p>
+    
+    <!-- Search and Filter Bar -->
+    <!-- <div class="card mb-4" >
+      <div class="card-body">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="Search jobs..." id="jobSearch">
+          </div>
+          <div class="col-md-3">
+            <select class="form-select" id="jobType">
+              <option value="">All Types</option>
+              <option value="full-time">Full-time</option>
+              <option value="part-time">Part-time</option>
+              <option value="contract">Contract</option>
+              <option value="remote">Remote</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <input type="text" class="form-control" placeholder="Location" id="location">
+          </div>
+          <div class="col-md-2">
+            <button class="btn btn-primary w-100" onclick="filterJobs()">
+              <i class="bi bi-funnel"></i> Filter
+            </button>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Job Listings -->
+    <div class="row" id="jobListings">
+      {% for job in jobs %}
+      <div class="col-md-6 mb-4 job-item" data-title="{{ job.title|lower }}" data-type="{{ job.type|lower }}" data-location="{{ job.location|lower }}" id="job-card-{{ job.id }}" data-job-id="{{ job.id }}"
+           data-opening-link="{{ job.opening_link }}"
+           data-discovered-date="{{ job.discovered_date }}"
+           data-job-description="{{ job.job_description }}"
+           data-years-of-experience="{{ job.years_of_experience }}"
+           data-opening-start-date="{{ job.opening_start_date|default:"" }}"
+           data-opening-end-date="{{ job.opening_end_date }}"
+           data-target-position="{{ job.title|default:"Open Posting" }}"
+           data-location="{{ job.location }}"
+           data-company="{{ job.company }}"
+           data-company-headcount="{{ job.company_headcount }}">
+        <div class="card h-100" >
+          <div class="card-body">
+            <!-- {{job}} -->
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <h5 class="card-title">{{ job.target_position }}</h5>
+              
+            </div>
+            <h6 class="card-subtitle mb-2 text-muted">
+              <i class="bi bi-building"></i> {{ job.company }}
+            </h6>
+            <p class="card-text" id="job-body-{{ job.id }}">
+              <!-- <i class="bi bi-geo-alt"></i> {{ job.id }}<br> -->
+              <i class="bi bi-geo-alt"></i> {{ job.location }}<br>
+              
+            </p>
+          </div>
+          <div class="card-footer bg-transparent">
+            <div class="btn-group w-100" role="group">
+              <button class="btn btn-outline-primary" onclick="viewJobWithParams(this)">
+                <i class="bi bi-eye"></i> View
+              </button>
+              <button class="btn btn-outline-success">
+                <a href="{{ job.opening_link }}"><i class="bi bi-send"></i> Apply</button></a>
+              </button>
+              <!-- <button class="btn btn-outline-warning" onclick="saveJob({{ job.id }})">
+                <i class="bi bi-bookmark"></i> Add to recommendations
+              </button> -->
+            </div>
+          </div>
+        </div>
+      </div>
+      {% empty %}
+      <div class="col-12">
+        <div class="alert alert-info text-center">
+          <i class="bi bi-info-circle"></i> No jobs found. Try adjusting your search criteria.
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<script>
+console.log("Script Start")
+const MAX_RETRIES = 5;
+
+function getCookie(name) {
+  let cookieValue = null;
+  if (document.cookie && document.cookie !== '') {
+    const cookies = document.cookie.split(';');
+    for (let i = 0; i < cookies.length; i++) {
+      const cookie = cookies[i].trim();
+      if (cookie.substring(0, name.length + 1) === (name + '=')) {
+        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+        break;
+      }
+    }
+  }
+  return cookieValue;
+}
+
+function filterJobs() {
+  const searchTerm = document.getElementById('jobSearch').value.toLowerCase();
+  const jobType = document.getElementById('jobType').value.toLowerCase();
+  const location = document.getElementById('location').value.toLowerCase();
+  
+  const jobItems = document.querySelectorAll('.job-item');
+  
+  jobItems.forEach(item => {
+    const title = item.dataset.title;
+    const type = item.dataset.type;
+    const loc = item.dataset.location;
+    
+    const matchesSearch = title.includes(searchTerm);
+    const matchesType = !jobType || type.includes(jobType);
+    const matchesLocation = !location || loc.includes(location);
+    
+    if (matchesSearch && matchesType && matchesLocation) {
+      item.style.display = 'block';
+    } else {
+      item.style.display = 'none';
+    }
+  });
+}
+
+function viewJob(jobId) {
+  window.location.href = `/jobs/detail/`;
+}
+function viewJobWithParams(btn) {
+  const el = btn.closest('.job-item');
+  if (!el) return;
+  const id = el.getAttribute('data-job-id') || '0';
+  const params = new URLSearchParams();
+  // include id in path for view resolution
+  const url = `/jobs/detail/`
+
+  // Build payload from data-attributes
+  const payload = {
+    job: {
+      opening_link: el.getAttribute('data-opening-link') || '',
+      discovered_date: el.getAttribute('data-discovered-date') || '',
+      job_description: el.getAttribute('data-job-description') || '',
+      years_of_experience: el.getAttribute('data-years-of-experience') || '',
+      opening_start_date: el.getAttribute('data-opening-start-date') || '',
+      opening_end_date: el.getAttribute('data-opening-end-date') || '',
+      target_position: el.getAttribute('data-target-position') || '',
+      location: el.getAttribute('data-location') || '',
+      company: el.getAttribute('data-company') || '',
+      company_headcount: el.getAttribute('data-company-headcount') || ''
+    }
+  };
+
+  // Pass payload via query string (URL-length permitting)
+  params.set('payload', JSON.stringify(payload));
+  window.location.href = `${url}?${params.toString()}`;
+}
+
+function applyJob(jobId) {
+  alert(`Applying to job ${jobId}...`);
+}
+
+function saveJob(jobId) {
+  alert(`Saving job ${jobId}...`);
+}
+
+function fetchAndUpdateJobDetail(jobId, attempt = 1) {
+  console.log(`Fetching job details for ${jobId}`)
+  const card = document.getElementById(`job-card-${jobId}`);
+  const body = document.getElementById(`job-body-${jobId}`);
+  const startEl = document.getElementById(`job-start-${jobId}`);
+
+  fetch(`/jobs/api/openings/${jobId}/`, { headers: { 'Accept': 'application/json' } })
+    .then(async (res) => {
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+      return res.json();
+    })
+    .then((data) => {
+      if (data.status !== 'success') {
+        throw new Error('API returned error');
+      }
+      // Update UI with latest details
+      if (body) {
+        body.innerHTML = `
+          <i class="bi bi-geo-alt"></i> ${jobId}<br>
+          <i class="bi bi-geo-alt"></i> ${data.years_of_experience || ''}<br>
+          <i class="bi bi-geo-alt"></i> ${data.location || ''}<br>
+          <i class="bi bi-currency-dollar"></i> Not disclosed<br>
+          <small class="text-muted">${data.opening_start_date || ''}</small>
+        `;
+      }
+      if (card) {
+        card.classList.remove('border-danger');
+      }
+    })
+    .catch((err) => {
+      if (card) {
+        card.classList.add('border', 'border-danger');
+      }
+      if (attempt < MAX_RETRIES) {
+        setTimeout(() => fetchAndUpdateJobDetail(jobId, attempt + 1), 1000 * attempt);
+      }
+    });
+}
+
+console.log("Adding event listener")
+// Kick off fetch for each card after DOM load
+// document.addEventListener('DOMContentLoaded', () => {
+//   document.querySelectorAll('.job-item')
+//     .forEach(el => {
+//       const id = el.getAttribute('data-job-id');
+//       if (id) {
+//         fetchAndUpdateJobDetail(id);
+//         return;
+//       }
+//       // Fallback to POST with inline payload when id is missing
+//       fetchAndUpdateJobDetailFromElement(el);
+//     });
+// });
+
+function fetchAndUpdateJobDetailFromElement(el, attempt = 1) {
+  const card = el;
+  const body = el.querySelector('.card-body .card-text');
+  const jobPayload = {
+    opening_link: el.getAttribute('data-opening-link') || '',
+    discovered_date: el.getAttribute('data-discovered-date') || '',
+    job_description: el.getAttribute('data-job-description') || '',
+    years_of_experience: el.getAttribute('data-years-of-experience') || '',
+    opening_start_date: el.getAttribute('data-opening-start-date') || '',
+    opening_end_date: el.getAttribute('data-opening-end-date') || '',
+    target_position: el.getAttribute('data-target-position') || '',
+    location: el.getAttribute('data-location') || '',
+    company: el.getAttribute('data-company') || '',
+    company_headcount: el.getAttribute('data-company-headcount') || ''
+  };
+
+  fetch(`/jobs/opening/`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json',
+      'X-CSRFToken': getCookie('csrftoken')
+    },
+    body: JSON.stringify({ job: jobPayload })
+  })
+  .then(async (res) => {
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    return res.json();
+  })
+  .then((data) => {
+    if (data.status !== 'success') {
+      throw new Error('API returned error');
+    }
+    if (body) {
+      body.innerHTML = `
+        <i class="bi bi-geo-alt"></i> ${data.title || ''}<br>
+        <i class="bi bi-geo-alt"></i> ${data.years_of_experience || ''}<br>
+        <i class="bi bi-geo-alt"></i> ${data.location || ''}<br>
+        <i class="bi bi-currency-dollar"></i> Not disclosed<br>
+        <small class="text-muted">${data.opening_start_date || ''}</small>
+      `;
+    }
+    if (card) {
+      card.classList.remove('border-danger');
+    }
+  })
+  .catch((err) => {
+    if (card) {
+      card.classList.add('border', 'border-danger');
+    }
+    if (attempt < MAX_RETRIES) {
+      setTimeout(() => fetchAndUpdateJobDetailFromElement(el, attempt + 1), 1000 * attempt);
+    }
+  });
+}
+console.log(`Script end.`)
+</script>
+{% endblock %}

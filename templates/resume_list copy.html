@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block title %}My Resumes{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between mb-3">
+    <h2>My Resumes</h2>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#uploadModal">Add Resume</button>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Position</th>
+            <th>Uploaded On</th>
+            <th>Experience (yrs)</th>
+            <th>Technologies</th>
+            <th>Location</th>
+            <th>Format</th>
+            <th>Parsed Status</th>
+            <th>View</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for resume in resumes %}
+        <tr>
+            <td>{{ resume.work_position }}</td>
+            <td>{{ resume.uploaded_date }}</td>
+            <td>{{ resume.years_of_experience }}</td>
+            <td>{{ resume.technologies }}</td>
+            <td>{{ resume.location }}</td>
+            <td>{{ resume.get_resume_format_display }}</td>
+            <td>{{ resume.get_parse_status_display }}</td>
+            {% if resume.parse_status == "complete" %}
+            <td>
+                <a href="{% url 'resume-detail' resume.pk %}" class="btn btn-sm btn-info">Details</a>
+            </td>
+            {% elif resume.parse_status == "in_progress" %}
+            <td>
+                Parsing...
+            </td>
+            {% else %}
+            <td>
+                <i 
+                class="text-danger" 
+                data-bs-toggle="tooltip" 
+                data-bs-placement="top" 
+                title="{{ resume.fail_message|default:'Parsing failed due to an unknown error.' }}"
+              >
+                {{ resume.fail_message|default:"Parsing failed"|truncatechars:15 }}</i>
+            </td>
+            {% endif %}
+            
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="6">No resumes uploaded yet.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<!-- Upload Modal -->
+<div class="modal fade" id="uploadModal" tabindex="-1" aria-labelledby="uploadModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="resumeUploadForm" method="post" enctype="multipart/form-data">
+        <div class="modal-header">
+          <h5 class="modal-title" id="uploadModalLabel">Upload Resume</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          {% csrf_token %}
+          <div class="mb-3">
+            <label for="file" class="form-label">Resume File</label>
+            <input type="file" name="file" class="form-control" required>
+          </div>
+          <!-- <div class="mb-3">
+            <label for="resume_format" class="form-label">Format</label>
+            <select name="resume_format" class="form-control">
+              {% for key, value in form.fields.resume_format.choices %}
+                <option value="{{ key }}">{{ value }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="work_position" class="form-label">Work Position</label>
+            <input type="text" name="work_position" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="years_of_experience" class="form-label">Years of Experience</label>
+            <input type="number" step="0.1" name="years_of_experience" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="technologies" class="form-label">Technologies</label>
+            <input type="text" name="technologies" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="location" class="form-label">Location</label>
+            <input type="text" name="location" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label for="contact_number" class="form-label">Contact Number</label>
+            <input type="text" name="contact_number" class="form-control">
+          </div> -->
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-success">Upload</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById("resumeUploadForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    let formData = new FormData(this);
+
+    fetch("{% url 'resume-upload' %}", {
+        method: "POST",
+        body: formData,
+        headers: {"X-CSRFToken": "{{ csrf_token }}"}
+    })
+    .then(response => response.json())
+    .then(data => {
+        if(data.success){
+            location.reload();
+        } else {
+            alert(`Upload failed! ${data.error}`);
+        }
+    });
+});
+</script>
+{% endblock %}

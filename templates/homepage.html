@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% block title %}Home - Hiretic{% endblock %}
+{% block content %}
+<div class="row">
+  <div class="col-md-8">
+    <h1>Welcome, {{ user.name|default:user.email }}!</h1>
+    <p class="lead">Find your next career opportunity with Hiretic AI.</p>
+    <i>Upload or Select the resume to see available opportinities.</i>
+    
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Job Openings</h5>
+            <p class="card-text">Browse available job opportunities and find your perfect match.</p>
+            <a href="{% url 'jobs-list' %}" class="btn btn-primary">View Jobs</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">My Resume</h5>
+            <p class="card-text">Upload and manage your resume to get personalized recommendations.</p>
+            <a href="career/resumes/" class="btn btn-primary">Manage Resume</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="row mt-4">
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Recommendations</h5>
+            <p class="card-text">View personalized job recommendations based on your profile.</p>
+            <a href="/api/career/recommendations/" class="btn btn-primary">View Recommendations</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Profile</h5>
+            <p class="card-text">Update your personal information and preferences.</p>
+            <a href="{% url 'profile-page' %}" class="btn btn-primary">Edit Profile</a>
+          </div>
+        </div>
+      </div>
+    </div> -->
+  </div>
+  
+  <div class="col-md-4">
+    <div class="card">
+      <div class="card-header">
+        <h5>Quick Stats</h5>
+      </div>
+      <div class="card-body">
+        <p><strong>Email:</strong> {{ user.email }}</p>
+        <p><strong>Verified:</strong> 
+          {% if user.email_verified %}
+            <span class="text-success">✓ Yes</span>
+          {% else %}
+            <span class="text-warning">⚠ Pending</span>
+          {% endif %}
+        </p>
+        <p><strong>Member since:</strong> {{ user.date_joined|date:"M d, Y" }}</p>
+        <p><strong>Target Profile:</strong> {{ main_resume.work_position }}</p>
+        <p><strong>Location:</strong> {{ main_resume.location }}</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

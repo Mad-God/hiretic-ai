@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Job Details{% endblock %}
+{% block content %}
+<h1>{{ opening.company }} — {{ opening.target_position }}</h1>
+<p><strong>Location:</strong> {{ opening.location }}</p>
+<p><strong>Experience:</strong> {{ opening.years_of_experience }}</p>
+<p><strong>Portal:</strong> {{ opening.portal.name }}</p>
+<p><strong>Link:</strong> <a href="{{ opening.opening_link }}" target="_blank">Apply</a></p>
+<hr />
+<pre>{{ opening.job_description }}</pre>
+{% endblock %}
+

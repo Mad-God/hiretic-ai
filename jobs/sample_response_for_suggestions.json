@@ -1,0 +1,25 @@
+{
+   "matching_qualities": [
+      "The candidate possesses experience in data analytics, as evidenced by their Data Analyst role at Uber India.",
+      "The candidate has experience with SQL and Python, both listed as preferred qualifications in the job description.",
+      "The candidate has experience building data pipelines using Airflow, which aligns with the responsibility of 'extracting data, building data pipelines'.",
+      "The candidate has experience in data collection and transformation, a skill mentioned in the preferred qualifications.",
+      "The candidate has experience in software development which can be applicable in designing and implementing seamless integrations between business goals and security systems"
+   ],
+   "matching_experience": [
+      "The candidate's experience as a Data Analyst at Uber India is directly relevant to the Data Analyst, Risk role at Google.",
+      "The candidate's experience as Platform Engineer / Software Development Engineer - Python showcases experience with relevant programming languages and system design.",
+      "The experience at Uvation / Cogno AI is beneficial in designing and implementing seamless integrations between business goals and security systems"
+   ],
+   "required_qualities": [
+      "The candidate needs to showcase more experience and projects related to Trust and Safety, policy, or cybersecurity.",
+      "Highlight any experience related to access and authentication management.",
+      "The job description specifies 4 years of experience whereas the candidate has 3.5 years of experience, therefore that must be highlighted. "
+   ],
+   "required_experience": [
+      "The candidate should acquire or highlight any experience with anomaly detection techniques or tools.",
+      "Exposure to cybersecurity tools and practices would significantly strengthen the profile.",
+      "Any experience with risk assessment or risk monitoring systems should be highlighted."
+   ],
+   "overall_compatibility": "68%"
+}

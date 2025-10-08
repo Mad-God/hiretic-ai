@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}Job Openings{% endblock %}
+{% block content %}
+<h1>Job Openings</h1>
+<form class="row g-2 mb-3" method="get">
+  <div class="col"><input class="form-control" name="company" placeholder="Company" value="{{ request.GET.company }}"></div>
+  <div class="col"><input class="form-control" name="location" placeholder="Location" value="{{ request.GET.location }}"></div>
+  <div class="col"><input class="form-control" name="target_position" placeholder="Position" value="{{ request.GET.target_position }}"></div>
+  <div class="col-auto"><button class="btn btn-primary" type="submit">Filter</button></div>
+  <div class="col-auto"><a class="btn btn-secondary" href="?">Clear</a></div>
+  </form>
+<ul class="list-group">
+  {% for opening in openings %}
+  <li class="list-group-item d-flex justify-content-between align-items-center">
+    <div>
+      <div><strong>{{ opening.company }}</strong> — {{ opening.target_position }} ({{ opening.location }})</div>
+      <small>Discovered: {{ opening.discovered_date }}</small>
+    </div>
+    <a class="btn btn-sm btn-outline-primary" href="{% url 'opening-detail-page' opening.id %}">Details</a>
+  </li>
+  {% empty %}
+  <li class="list-group-item">No openings found.</li>
+  {% endfor %}
+</ul>
+{% endblock %}
+

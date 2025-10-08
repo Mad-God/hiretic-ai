@@ -1,0 +1,366 @@
+{% extends 'base.html' %}
+{% block title %}Job Detail{% endblock %}
+{% block content %}
+<div class="container py-4">
+  <h2 class="mb-3">{{ job.target_position|default:"Job Detail" }}</h2>
+  <div class="card mb-3">
+    <div class="card-body">
+        <!-- Company Section -->
+  <div class="mb-3">
+    <h5 class="mb-2">🏢 Company Details</h5>
+    {% if job.company.name %}
+      <p class="mb-1"><strong>Name:</strong> {{ job.company.name }}</p>
+    {% endif %}
+    <!-- {% if job.company.logo %}
+      <p><img src="{{ job.company.logo }}" alt="{{ job.company.name }} logo" class="img-fluid rounded" style="max-width: 120px;"></p>
+    {% endif %} -->
+    {% if job.company.sameAs %}
+      <p><strong>Profile:</strong> 
+        <a href="{{ job.company.sameAs }}" target="_blank">{{ job.company.sameAs }}</a>
+      </p>
+    {% endif %}
+  </div>
+
+  <!-- Location Section -->
+  <div class="mb-3">
+    <h5 class="mb-2">📍 Location</h5>
+    {% if job.location.address %}
+      <p class="mb-1"><strong>City:</strong> {{ job.location.address.addressLocality }}</p>
+      <p class="mb-1"><strong>Country:</strong> {{ job.location.address.addressCountry }}</p>
+    {% endif %}
+    <!-- {% if job.location.latitude and job.location.longitude %} -->
+      <!-- <p class="mb-1">
+        <strong>Coordinates:</strong> {{ job.location.latitude }}, {{ job.location.longitude }}
+      </p> -->
+      <!-- <p>
+        <a href="https://www.google.com/maps?q={{ job.location.latitude }},{{ job.location.longitude }}" target="_blank">
+          View on Google Maps
+        </a>
+      </p> -->
+    <!-- {% endif %} -->
+  </div>
+      
+      
+        <p class="mb-1"><strong>Years of Experience:</strong> {{ job.years_of_experience }}</p>
+      <p class="mb-1"><strong>Opening Start:</strong> {{ job.opening_start_date }}</p>
+      <p class="mb-1"><strong>Opening End:</strong> {{ job.opening_end_date }}</p>
+      <p class="mb-1"><strong>Discovered:</strong> {{ job.discovered_date }}</p>
+
+       <!-- Highlighted Button for Open Posting -->
+        <div class="my-3 text-center">
+            <a href="{{ job.opening_link }}" target="_blank"
+            class="btn btn-primary btn-lg px-4 py-2 shadow-sm">
+            🔗 Open Posting
+            </a>
+        </div>
+        <div class="my-3 text-center">
+            <span
+            class="btn btn-primary btn-lg px-4 py-2 shadow-sm" id="btn-ai-suggest">
+            Get AI Suggestions
+        </span>
+        </div>
+      <!-- <p class="mb-1"><strong>Link:</strong> <a href="{{ job.opening_link }}" target="_blank">Open posting</a></p> -->
+      <hr>
+      <p class="mb-2"><strong>Description</strong></p>
+      <div id="job-description" class="border rounded p-3 bg-light">
+        <div id="job-description-sections" class="row g-3"></div>
+      </div>
+      <template id="job-description-raw">{{ job.job_description|safe }}</template>
+    </div>
+  </div>
+
+  <!-- <div class="d-flex gap-2 mb-3">
+    <button class="btn btn-primary" id="btn-ai-suggest">Get AI suggestions</button>
+  </div> -->
+
+  <div id="ai-suggestions" class="d-none">
+    <div class="row" id="ai-suggestions-row">
+      <!-- Rendered dynamically -->
+    </div>
+  </div>
+</div>
+
+<script>
+function getCookie(name) {
+  let cookieValue = null;
+  if (document.cookie && document.cookie !== '') {
+    const cookies = document.cookie.split(';');
+    for (let i = 0; i < cookies.length; i++) {
+      const cookie = cookies[i].trim();
+      if (cookie.substring(0, name.length + 1) === (name + '=')) {
+        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+        break;
+      }
+    }
+  }
+  return cookieValue;
+}
+
+document.getElementById('btn-ai-suggest').addEventListener('click', function() {
+  const payload = { job: {
+    title: `{{ job.target_position|default:'""'|safe }}`,
+    target_position: `{{ job.target_position|default:'""'|safe }}`,
+    company: `{{ job.company|default:'""'|safe }}`,
+    location: `{{ job.location|default:'""'|safe }}`,
+    years_of_experience: `{{ job.years_of_experience|default:'""'|safe }}`,
+    opening_start_date: `{{ job.opening_start_date|default:'""'|safe }}`,
+    opening_end_date: `{{ job.opening_end_date|default:'""'|safe }}`,
+    discovered_date: `{{ job.discovered_date|default:'""'|safe }}`,
+    opening_link: `{{ job.opening_link|default:'""'|safe }}`,
+    job_description: `{{ job.job_description|default:'""'|safe }}`
+  }};
+
+  fetch('/jobs/ai-suggestions/', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'Accept': 'application/json',
+      'X-CSRFToken': getCookie('csrftoken')
+    },
+    body: JSON.stringify(payload)
+  })
+  .then(async (res) => {
+    if (!res.ok) {
+      throw new Error(`HTTP ${res.status}`);
+    }
+    return res.json();
+  })
+  .then((data) => {
+    const container = document.getElementById('ai-suggestions');
+    const row = document.getElementById('ai-suggestions-row');
+    row.innerHTML = '';
+
+    // Helper to create list card
+    function createListCard(title, items, accent = 'primary') {
+      const col = document.createElement('div');
+      col.className = 'col-md-6 mb-3';
+      const card = document.createElement('div');
+      card.className = 'card h-100';
+      const body = document.createElement('div');
+      body.className = 'card-body';
+      const h5 = document.createElement('h5');
+      h5.className = `card-title text-${accent}`;
+      h5.textContent = title;
+      const ul = document.createElement('ul');
+      ul.className = 'mb-0 ps-3';
+      if (items && items.length) {
+        items.forEach(txt => {
+          const li = document.createElement('li');
+          li.textContent = txt;
+          ul.appendChild(li);
+        });
+      } else {
+        const li = document.createElement('li');
+        li.textContent = 'No items available';
+        ul.appendChild(li);
+      }
+      body.appendChild(h5);
+      body.appendChild(ul);
+      card.appendChild(body);
+      col.appendChild(card);
+      return col;
+    }
+
+    function renderFromJson(obj) {
+      const matching_qualities = obj.matching_qualities || [];
+      const matching_experience = obj.matching_experience || [];
+      const required_qualities = obj.required_qualities || [];
+      const required_experience = obj.required_experience || [];
+      const overall_compatibility = obj.overall_compatibility || '';
+
+      // Overall compatibility card with progress bar
+      const compatCol = document.createElement('div');
+      compatCol.className = 'col-12 mb-3';
+      const compatCard = document.createElement('div');
+      compatCard.className = 'card';
+      const compatBody = document.createElement('div');
+      compatBody.className = 'card-body';
+      const compatTitle = document.createElement('h5');
+      compatTitle.className = 'card-title';
+      compatTitle.textContent = 'Overall Compatibility';
+      const progress = document.createElement('div');
+      progress.className = 'progress';
+      const progressBar = document.createElement('div');
+      progressBar.className = 'progress-bar';
+      let pct = 0;
+      if (typeof overall_compatibility === 'string' && overall_compatibility.endsWith('%')) {
+        pct = parseInt(overall_compatibility.replace('%','')) || 0;
+      } else if (typeof overall_compatibility === 'number') {
+        pct = overall_compatibility;
+      }
+      progressBar.style.width = `${pct}%`;
+      progressBar.setAttribute('aria-valuenow', pct);
+      progressBar.setAttribute('aria-valuemin', '0');
+      progressBar.setAttribute('aria-valuemax', '100');
+      progressBar.textContent = `${pct}%`;
+      progress.appendChild(progressBar);
+      compatBody.appendChild(compatTitle);
+      compatBody.appendChild(progress);
+      compatCard.appendChild(compatBody);
+      compatCol.appendChild(compatCard);
+      row.appendChild(compatCol);
+
+      row.appendChild(createListCard('Matching Qualities', matching_qualities, 'success'));
+      row.appendChild(createListCard('Matching Experience', matching_experience, 'success'));
+      row.appendChild(createListCard('Required Qualities', required_qualities, 'danger'));
+      row.appendChild(createListCard('Required Experience', required_experience, 'danger'));
+      container.classList.remove('d-none');
+    }
+
+    // If server returns `response` (stringified JSON or object), parse and render
+    if (data && data.response) {
+      try {
+        const parsed = (typeof data.response === 'string') ? JSON.parse(data.response) : data.response;
+        renderFromJson(parsed || {});
+        return;
+      } catch (e) {
+        // fall through to other formats
+      }
+    }
+
+    // If server returns ready-to-render markup
+    if (data && data.markup) {
+      const col = document.createElement('div');
+      col.className = 'col-12';
+      const card = document.createElement('div');
+      card.className = 'card';
+      const body = document.createElement('div');
+      body.className = 'card-body';
+      body.innerHTML = data.markup;
+      card.appendChild(body);
+      col.appendChild(card);
+      row.appendChild(col);
+      container.classList.remove('d-none');
+      return;
+    }
+
+    // Otherwise, try to render JSON from root
+    if (data) {
+      renderFromJson(data);
+      return;
+    }
+
+    // No known format
+    const col = document.createElement('div');
+    col.className = 'col-12';
+    const alert = document.createElement('div');
+    alert.className = 'alert alert-warning';
+    alert.textContent = 'No suggestions available';
+    col.appendChild(alert);
+    row.appendChild(col);
+    container.classList.remove('d-none');
+  })
+  .catch((err) => {
+    const container = document.getElementById('ai-suggestions');
+    const row = document.getElementById('ai-suggestions-row');
+    row.innerHTML = '';
+    const col = document.createElement('div');
+    col.className = 'col-12';
+    const alert = document.createElement('div');
+    alert.className = 'alert alert-danger';
+    alert.textContent = 'Error fetching suggestions';
+    col.appendChild(alert);
+    row.appendChild(col);
+    container.classList.remove('d-none');
+  });
+});
+
+// Parse and render the HTML-escaped job description with basic styling
+(function renderJobDescription(){
+  const rawTpl = document.getElementById('job-description-raw');
+  const container = document.getElementById('job-description');
+  const sectionsRow = document.getElementById('job-description-sections');
+  if (!rawTpl || !container) return;
+  const raw = rawTpl.innerHTML || '';
+  // Create a temporary element to decode HTML entities
+  const tmp = document.createElement('textarea');
+  tmp.innerHTML = raw;
+  const decoded = tmp.value;
+  // Build a DOM to parse sections
+  const wrapper = document.createElement('div');
+  wrapper.innerHTML = decoded;
+
+  try {
+    const strongs = Array.from(wrapper.querySelectorAll('strong'));
+    const sections = [];
+
+    function collectUntil(nextStart, startNode) {
+      const nodes = [];
+      let n = startNode.nextSibling;
+      while (n && n !== nextStart) {
+        nodes.push(n);
+        n = n.nextSibling;
+      }
+      return nodes;
+    }
+
+    for (let i = 0; i < strongs.length; i++) {
+      const titleText = strongs[i].textContent.replace(/\s+/g,' ').trim().replace(/:$/, '');
+      const nextStrong = strongs[i+1] || null;
+      const contentNodes = collectUntil(nextStrong, strongs[i]);
+      const col = document.createElement('div');
+      col.className = 'col-12';
+      const card = document.createElement('div');
+      card.className = 'card';
+      const body = document.createElement('div');
+      body.className = 'card-body';
+      const h5 = document.createElement('h5');
+      h5.className = 'card-title';
+      h5.textContent = titleText;
+      body.appendChild(h5);
+
+      const temp = document.createElement('div');
+      contentNodes.forEach(node => temp.appendChild(node.cloneNode(true)));
+      // Tidy lists
+      temp.querySelectorAll('ul').forEach(ul => ul.classList.add('mb-2'));
+      temp.querySelectorAll('li').forEach(li => li.classList.add('mb-1'));
+      body.appendChild(temp);
+
+      card.appendChild(body);
+      col.appendChild(card);
+      sections.push(col);
+    }
+
+    // Any trailing content after last strong
+    if (strongs.length) {
+      let tail = [];
+      let n = strongs[strongs.length - 1].nextSibling;
+      while (n) { tail.push(n); n = n.nextSibling; }
+      if (tail.length) {
+        const col = document.createElement('div');
+        col.className = 'col-12';
+        const card = document.createElement('div');
+        card.className = 'card';
+        const body = document.createElement('div');
+        body.className = 'card-body';
+        const h5 = document.createElement('h5');
+        h5.className = 'card-title';
+        h5.textContent = 'Additional Information';
+        body.appendChild(h5);
+        const temp = document.createElement('div');
+        tail.forEach(node => temp.appendChild(node.cloneNode(true)));
+        body.appendChild(temp);
+        card.appendChild(body);
+        col.appendChild(card);
+        sections.push(col);
+      }
+    }
+
+    if (sections.length && sectionsRow) {
+      sections.forEach(col => sectionsRow.appendChild(col));
+    } else {
+      // Fallback to raw wrapper if no sections detected
+      wrapper.querySelectorAll('ul').forEach(ul => { ul.classList.add('mb-2'); });
+      wrapper.querySelectorAll('li').forEach(li => { li.classList.add('mb-1'); });
+      container.appendChild(wrapper);
+    }
+  } catch (e) {
+    // Robust fallback
+    wrapper.querySelectorAll('ul').forEach(ul => { ul.classList.add('mb-2'); });
+    wrapper.querySelectorAll('li').forEach(li => { li.classList.add('mb-1'); });
+    container.appendChild(wrapper);
+  }
+})();
+</script>
+{% endblock %}
+

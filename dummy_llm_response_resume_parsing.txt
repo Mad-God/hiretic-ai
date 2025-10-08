@@ -1,0 +1,30 @@
+```json
+{
+  "resume_format": "txt",
+  "resume_file_path": "",
+  "work_position": "Data Analyst",
+  "years_of_experience": 3.17,
+  "technologies": "Python, SQL, Django, Flask, Pandas, JavaScript, HTML, Git, Docker, CI/CD",
+  "other_attributes": {
+    "email": "stmsng2001@gmail.com",
+    "education": "Bachelor of Computer Application (Computer Science), Lucknow University, 2019 - 2022",
+    "companies": [
+      {
+        "name": "Uber India (via Indium Technologies)",
+        "role": "Data Analyst",
+        "duration": "Jul 2024 – Present"
+      },
+      {
+        "name": "Uvation / Cogno AI (acquired by Exotel)",
+        "role": "Backend Engineer - Python",
+        "duration": "Apr 2022 – July 2024"
+      }
+    ],
+    "summary": "Software Engineer with 3+ years of hands-on industry experience in full-stack development, cloud platforms, and modern DevOps practices.",
+    "certifications": [],
+    "linked_profiles": {}
+  },
+  "location": "Hyderabad, India",
+  "contact_number": "+91-9214558839"
+}
+```

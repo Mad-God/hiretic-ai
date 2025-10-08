@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Profile{% endblock %}
+{% block content %}
+<h1>Profile</h1>
+<p>Email: {{ user.email }}</p>
+<p>Name: {{ user.name }}</p>
+<p>Email verified: {{ user.email_verified }}</p>
+<a class="btn btn-secondary" href="{% url 'profile-edit-page' %}">Edit</a>
+{% endblock %}
+

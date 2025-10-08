@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% block title %}Jobs Dashboard{% endblock %}
+{% block content %}
+<div class="row">
+  <div class="col-md-8">
+    <h1><i class="bi bi-briefcase"></i> Jobs Dashboard</h1>
+    <p class="lead">Welcome to your jobs management center, {{ user.name|default:user.email }}!</p>
+    
+    <!-- Stats Cards -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title text-primary">{{ total_jobs }}</h5>
+            <p class="card-text">Total Jobs Available</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title text-success">{{ applied_jobs }}</h5>
+            <p class="card-text">Jobs Applied</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-center">
+          <div class="card-body">
+            <h5 class="card-title text-warning">{{ saved_jobs }}</h5>
+            <p class="card-text">Saved Jobs</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="card">
+      <div class="card-header">
+        <h5><i class="bi bi-clock-history"></i> Recent Activity</h5>
+      </div>
+      <div class="card-body">
+        {% for activity in recent_activity %}
+        <div class="d-flex justify-content-between align-items-center border-bottom py-2">
+          <div>
+            <strong>{{ activity.job }}</strong>
+            <br>
+            <small class="text-muted">{{ activity.date }}</small>
+          </div>
+          <span class="badge bg-{% if activity.status == 'Applied' %}primary{% elif activity.status == 'Saved' %}warning{% else %}secondary{% endif %}">
+            {{ activity.status }}
+          </span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  
+  <div class="col-md-4">
+    <div class="card">
+      <div class="card-header">
+        <h5><i class="bi bi-gear"></i> Quick Actions</h5>
+      </div>
+      <div class="card-body">
+        <a href="{% url 'jobs-list' %}" class="btn btn-primary w-100 mb-2">
+          <i class="bi bi-search"></i> Browse Jobs
+        </a>
+        <a href="/api/career/resumes/" class="btn btn-outline-primary w-100 mb-2">
+          <i class="bi bi-file-earmark-person"></i> Manage Resume
+        </a>
+        <a href="{% url 'profile-page' %}" class="btn btn-outline-secondary w-100">
+          <i class="bi bi-person"></i> Update Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

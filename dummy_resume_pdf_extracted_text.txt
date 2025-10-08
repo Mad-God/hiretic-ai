@@ -1,0 +1,70 @@
+SATYAM SINGH
++91-9214558839 ⋄ Hyderabad, India ⋄ stmsng2001@gmail.com
+
+SUMMARY
+
+Software Engineer with 3+ years of hands-on industry experience in full-stack development, cloud platforms, and
+modern DevOps practices. Skilled in building modular, API-first, and scalable applications leveraging Python,
+Django, and AWS services. Strong background in microservices, RESTful design, and CI/CD pipelines. Experienced
+with pipelines, and modern testing frameworks. Adept at cross-functional collaboration, delivering high-quality
+software solutions, and driving innovation in consumer-facing products.
+
+SKILLS
+
+Languages & Frameworks:
+DevOps and Clud
+
+Git, Docker, CI/CD, Agentic AI Solutions
+
+Python, SQL, Django, Flask, Pandas, JavaScript, HTML,
+
+EXPERIENCE
+
+Data Analyst
+Uber India (External via Indium Technologies)
+
+July 2024 – Present
+
+• Designed and implemented automated data collection mechanisms from vendor sites via APIs and HTML scrap-
+
+ing using Python.
+
+• Contributed to a pricing strategy project where the Uber Eats team required accurate in-store menu and com-
+
+petitor price data to optimize pricing models.
+
+• Built and maintained web scraping workflows in Python (using libraries like Requests, BeautifulSoup, and
+
+Selenium
+
+• Implemented error handling, logging, and scheduling mechanisms to improve the efficiency, accuracy, and scal-
+
+ability of scraping operations.
+
+Backend Engineer - Python
+Uvation (including work for Cogno AI, acquired by Exotel)
+
+April 2022 – July 2024
+Lucknow, UP
+
+• Designed and developed backend services using Django, React, improving system performance and third-party
+
+tools.
+
+• Led development efforts across 3 major client projects and contributed to 5 internal initiatives, achieving 90%
+
+client satisfaction rating in the BFSI sector.
+
+• Built and optimized scalable chatbot messaging using redis.
+• Deployed backend systems with Docker and PostgreSQL, enhancing application efficiency and maintainability.
+• Improved Python codebases using NumPy and Pandas, streamlining data workflows and reducing compute
+
+overhead.
+
+EDUCATION
+
+Bachelor of Computer Application (Computer Science), Lucknow University
+
+2019 - 2022
+
+

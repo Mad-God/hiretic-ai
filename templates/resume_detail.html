@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% block title %}Edit Resume{% endblock %}
+
+{% block content %}
+<h4 class="fw-bold mb-3 text-primary border-bottom pb-2">Edit Resume</h4>
+
+<form method="POST" enctype="multipart/form-data" class="small shadow-sm p-3 rounded bg-light"
+      action="{% url 'resume-edit' resume.id %}">
+    {% csrf_token %}
+
+    <div class="row g-3">
+        <!-- BASIC RESUME FIELDS -->
+        <div class="col-md-6">
+            <label for="work_position" class="form-label fw-semibold">Work Position</label>
+            <input type="text" id="work_position" name="work_position" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.work_position }}">
+        </div>
+
+        <div class="col-md-3">
+            <label for="years_of_experience" class="form-label fw-semibold">Experience (yrs)</label>
+            <input type="number" step="0.1" id="years_of_experience" name="years_of_experience" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.years_of_experience }}">
+        </div>
+
+        <div class="col-md-3">
+            <label for="contact_number" class="form-label fw-semibold">Contact</label>
+            <input type="text" id="contact_number" name="contact_number" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.contact_number }}">
+        </div>
+
+        <div class="col-md-6">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" id="email" name="email" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.other_attributes.email }}">
+        </div>
+
+        <div class="col-md-6">
+            <label for="location" class="form-label fw-semibold">Location</label>
+            <input type="text" id="location" name="location" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.location }}">
+        </div>
+
+        <!-- COMPANIES SECTION -->
+        <div class="col-md-12">
+            <label class="form-label fw-semibold">Companies</label>
+            <div class="row g-2 border rounded p-2 bg-white">
+                {% for company in resume.other_attributes.companies %}
+                <div class="col-md-4">
+                    <input type="text" class="form-control form-control-sm text-dark fw-medium"
+                           name="company_name_{{ forloop.counter }}" 
+                           placeholder="Company Name" value="{{ company.name }}">
+                </div>
+                <div class="col-md-4">
+                    <input type="text" class="form-control form-control-sm text-dark fw-medium"
+                           name="company_role_{{ forloop.counter }}" 
+                           placeholder="Role" value="{{ company.role }}">
+                </div>
+                <div class="col-md-4">
+                    <input type="text" class="form-control form-control-sm text-dark fw-medium"
+                           name="company_duration_{{ forloop.counter }}" 
+                           placeholder="Duration" value="{{ company.duration }}">
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <label for="technologies" class="form-label fw-semibold">Technologies</label>
+            <textarea id="technologies" name="technologies" rows="2" 
+                      class="form-control form-control-sm text-dark fw-medium">{{ resume.technologies }}</textarea>
+        </div>
+
+        <!-- PROMINENT RESUME FILE BUTTON -->
+        <div class="col-md-6 d-flex flex-column justify-content-end">
+            <label class="form-label fw-semibold mb-1">Resume File</label>
+            <a href="{{ resume.file.url }}" target="_blank" 
+               class="btn btn-lg btn-primary d-inline-flex align-items-center justify-content-center gap-2 shadow-sm fw-semibold py-2"
+               style="border-radius: 8px;">
+                <i class="bi bi-file-earmark-arrow-down fs-5"></i>
+                View / Download Resume
+            </a>
+        </div>
+    </div>
+
+    <hr class="my-3">
+
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label for="education" class="form-label fw-semibold">Education</label>
+            <input type="text" id="education" name="education" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{{ resume.other_attributes.education }}">
+        </div>
+
+        <div class="col-md-12">
+            <label for="summary" class="form-label fw-semibold">Summary</label>
+            <textarea id="summary" name="summary" rows="2" 
+                      class="form-control form-control-sm text-dark fw-medium">{{ resume.other_attributes.summary }}</textarea>
+        </div>
+
+        <!-- CERTIFICATIONS -->
+        <div class="col-md-12">
+            <label for="certifications" class="form-label fw-semibold">Certifications (comma-separated)</label>
+            <input type="text" id="certifications" name="certifications" 
+                   class="form-control form-control-sm text-dark fw-medium"
+                   value="{% if resume.other_attributes.certifications %}{{ resume.other_attributes.certifications|join:', ' }}{% endif %}">
+        </div>
+    </div>
+
+    <div class="mt-4 d-flex gap-3 justify-content-end">
+        <button type="submit" class="btn btn-success px-4 fw-semibold shadow-sm">
+            <i class="bi bi-check-circle me-1"></i> Save Changes
+        </button>
+        <a href="{% url 'resume-list' %}" class="btn btn-outline-secondary px-4 fw-semibold">
+            <i class="bi bi-x-circle me-1"></i> Cancel
+        </a>
+    </div>
+</form>
+
+<!-- Bootstrap Icons (if not already included) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+{% endblock %}
