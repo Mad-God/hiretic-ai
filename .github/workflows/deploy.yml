@@ -1,0 +1,49 @@
+name: CI/CD Pipeline for Django (Oracle Cloud)
+
+on:
+  push:
+    branches:
+      - main  # Trigger when code is pushed to main branch
+
+jobs:
+  deploy:
+    name: Deploy to OCI Compute
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Tests (Optional)
+        run: |
+          pip install -r requirements.txt
+          # python manage.py test || echo "Tests failed, skipping deployment"
+
+      - name: Setup SSH for Deployment
+        uses: webfactory/ssh-agent@v0.8.1
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Deploy to Oracle Cloud Compute
+        env:
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+        run: |
+          echo "Starting deployment..."
+          ssh -o StrictHostKeyChecking=no $SSH_USER@$SSH_HOST << 'EOF'
+            cd /home/ubuntu/hiretic-ai
+            echo "Pulling latest code..."
+            git fetch origin main
+            git reset --hard origin/main
+            source venv/bin/activate
+            pip install -r requirements.txt
+            python manage.py migrate --noinput
+            python manage.py collectstatic --no-input
+            sudo systemctl restart gunicorn
+            echo "Deployment complete!"
+          EOF
