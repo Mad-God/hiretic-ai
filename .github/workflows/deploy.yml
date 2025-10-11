@@ -19,10 +19,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run Tests (Optional)
-        run: |
-          pip install -r reqquirements.txt
-          # python manage.py test || echo "Tests failed, skipping deployment"
+      # - name: Run Tests (Optional)
+      #   run: |
+      #     pip install -r reqquirements.txt
+      #     # python manage.py test || echo "Tests failed, skipping deployment"
 
       - name: Setup SSH for Deployment
         uses: webfactory/ssh-agent@v0.9.1
