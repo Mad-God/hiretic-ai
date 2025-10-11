@@ -21,7 +21,7 @@ jobs:
 
       - name: Run Tests (Optional)
         run: |
-          pip install -r requirements.txt
+          pip install -r reqquirements.txt
           # python manage.py test || echo "Tests failed, skipping deployment"
 
       - name: Setup SSH for Deployment
