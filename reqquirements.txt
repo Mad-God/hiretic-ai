@@ -1,3 +1,4 @@
+
 annotated-types
 anthropic
 anyio
@@ -87,7 +88,7 @@ pyparsing
 PyPDF2
 python-dateutil
 python-dotenv
-pywin32
+# pywin32
 PyYAML
 pyzmq
 requests
