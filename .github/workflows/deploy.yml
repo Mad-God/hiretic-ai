@@ -25,9 +25,16 @@ jobs:
           # python manage.py test || echo "Tests failed, skipping deployment"
 
       - name: Setup SSH for Deployment
-        uses: webfactory/ssh-agent@v0.8.1
+        uses: webfactory/ssh-agent@v0.9.1
         with:
           ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+      - name: Cache pip packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('**/reqquirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
 
       - name: Deploy to Oracle Cloud Compute
         env:
@@ -41,7 +48,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             source venv/bin/activate
-            pip install -r requirements.txt
+            pip install -r reqquirements.txt
             python manage.py migrate --noinput
             python manage.py collectstatic --no-input
             sudo systemctl restart gunicorn
