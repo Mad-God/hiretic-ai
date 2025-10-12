@@ -5,7 +5,6 @@ urlpatterns = [
     # Dummy test endpoints
     path('test/', views.dummy_view, name='jobs-test'),
     path('api/test/', views.api_dummy_view, name='jobs-api-test'),
-    
     # Main job views
     path('dashboard/', views.jobs_dashboard, name='jobs-dashboard'),
     path('list/', views.jobs_list, name='jobs-list'),

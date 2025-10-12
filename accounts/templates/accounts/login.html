@@ -1,58 +1,180 @@
 {% extends 'base.html' %}
-{% block title %}Login{% endblock %}
+{% block title %}Welcome | Satyam Singh{% endblock %}
 {% block content %}
 
-<div class="row justify-content-center">
-  <div class="col-md-6 col-lg-5">
-    <div class="card shadow-lg border-0 rounded-3">
-      <div class="card-body p-4">
-        <h2 class="text-center mb-4">Login</h2>
+<style>
+  body {
+    background: linear-gradient(135deg, #f9fafb, #e0e7ff);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+  .hero-section {
+    text-align: center;
+    padding: 4rem 1rem 3rem;
+  }
+  .hero-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #1f2937;
+  }
+  .hero-section p {
+    color: #4b5563;
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 1rem auto 2rem;
+  }
+  a.demo-link {
+    display: inline-block;
+    margin-top: 1rem;
+    font-weight: 500;
+    color: #2563eb;
+    text-decoration: none;
+  }
+  a.demo-link:hover {
+    text-decoration: underline;
+  }
 
-        {% if messages %}
-        <div aria-live="polite" aria-atomic="true" class="position-relative">
-          <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1100;">
-            {% for message in messages %}
-            <div class="toast align-items-center text-white {% if message.tags == 'error' %}bg-danger{% else %}bg-success{% endif %} border-0" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="4000">
-              <div class="d-flex">
-                <div class="toast-body">{{ message }}</div>
-                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
-              </div>
-            </div>
-            {% endfor %}
-          </div>
-        </div>
-        <script>
-          document.addEventListener('DOMContentLoaded', function(){
-            var toastElList = [].slice.call(document.querySelectorAll('.toast'));
-            toastElList.map(function (toastEl) { return new bootstrap.Toast(toastEl).show(); });
-          });
-        </script>
-        {% endif %}
+  .developer-info {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  }
+  .developer-info h2 {
+    text-align: center;
+    font-weight: 600;
+    color: #111827;
+  }
+  .developer-info p {
+    color: #374151;
+    line-height: 1.7;
+  }
+  .developer-info ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .developer-info ul li {
+    margin-bottom: 0.6rem;
+  }
+  .tech-list span {
+    display: inline-block;
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 0.4rem 0.8rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    margin: 0.25rem;
+  }
+  .login-card {
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    padding: 2rem;
+    max-width: 420px;
+    margin: 3rem auto;
+  }
+</style>
+<!-- Login Section -->
+<div class="login-card">
+  <h3 class="text-center mb-4">Member Login</h3>
 
-        <form method="post" novalidate>
-          {% csrf_token %}
-          <div class="mb-3">
-            {{ form.email.label_tag }}
-            {{ form.email }}
-          </div>
-          <div class="mb-3">
-            {{ form.password.label_tag }}
-            {{ form.password }}
-          </div>
-
-          <div class="d-grid">
-            <button class="btn btn-primary btn-lg" type="submit">Login</button>
-          </div>
-        </form>
-
-        <div class="text-center mt-3">
-          <a class="text-decoration-none" href="{% url 'signup-page' %}">Create an account</a>
-          <span class="mx-2">•</span>
-          <a class="text-decoration-none" href="{% url 'password-reset-page' %}">Forgot password?</a>
+  {% if messages %}
+  <div aria-live="polite" aria-atomic="true" class="position-relative">
+    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 1100;">
+      {% for message in messages %}
+      <div class="toast align-items-center text-white {% if message.tags == 'error' %}bg-danger{% else %}bg-success{% endif %} border-0" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="4000">
+        <div class="d-flex">
+          <div class="toast-body">{{ message }}</div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
         </div>
       </div>
+      {% endfor %}
     </div>
   </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      var toastElList = [].slice.call(document.querySelectorAll('.toast'));
+      toastElList.map(function (toastEl) { return new bootstrap.Toast(toastEl).show(); });
+    });
+  </script>
+  {% endif %}
+
+  <form method="post" novalidate>
+    {% csrf_token %}
+    <div class="mb-3">
+      {{ form.email.label_tag }}
+      {{ form.email }}
+    </div>
+    <div class="mb-3">
+      {{ form.password.label_tag }}
+      {{ form.password }}
+    </div>
+
+    <div class="d-grid">
+      <button class="btn btn-primary btn-lg" type="submit">Login</button>
+    </div>
+  </form>
+
+  <div class="text-center mt-3">
+    <a href="{% url 'signup-page' %}" class="text-decoration-none">Create an account</a>
+    <span class="mx-2">•</span>
+    <a href="{% url 'password-reset-page' %}" class="text-decoration-none">Forgot password?</a>
+  </div>
 </div>
+
+<!-- Hero Section -->
+<div class="hero-section">
+  <h1>👋 Hi, I'm Satyam Singh</h1>
+  <p>
+    Data Analyst & Full Stack Engineer based in Hyderabad, India — passionate about
+    building scalable systems, cloud-driven data workflows, and modern DevOps pipelines.
+  </p>
+  <a href="https://example.com/demo" target="_blank" class="demo-link">
+    🎥 Watch a quick 2-minute demo here
+  </a>
+</div>
+
+<!-- Developer Information -->
+<div class="developer-info">
+  <h2 class="mb-3">About Me</h2>
+  <p>
+    Software Engineer with <strong>3.5 years</strong> of hands-on experience in
+    full-stack development, data analytics, and cloud computing. Adept at building
+    modular, API-first, and scalable applications leveraging <strong>Python, Django, and AWS</strong>.
+    Experienced with microservices architecture, RESTful APIs, and CI/CD pipelines.
+  </p>
+
+  <h5 class="mt-4">💼 Professional Experience</h5>
+  <ul>
+    <li><strong>Uber India (via Indium Technologies)</strong> — Data Analyst <em>(July 2024 – Present)</em></li>
+    <li><strong>Uvation / Cogno AI (acquired by Exotel)</strong> — Platform Engineer / Software Development Engineer - Python <em>(April 2022 – July 2024)</em></li>
+  </ul>
+
+  <h5 class="mt-4">🧠 Technologies</h5>
+  <div class="tech-list">
+    <span>Python</span><span>SQL</span><span>Django</span><span>Flask</span><span>Pandas</span>
+    <span>JavaScript</span><span>HTML</span><span>Git</span><span>Airflow</span><span>AWS</span>
+    <span>Docker</span><span>CI/CD</span>
+  </div>
+
+  <h5 class="mt-4">🎓 Education</h5>
+  <p>
+    Bachelor of Computer Application (Computer Science), Lucknow University (2019 - 2022)
+  </p>
+
+  <h5 class="mt-4">📫 Contact</h5>
+  <p>
+    Email: <a href="mailto:stmsng2001@gmail.com">stmsng2001@gmail.com</a><br>
+    Phone: +91-9214558839<br>
+    Location: Hyderabad, India
+  </p>
+
+  <div class="text-center mt-4">
+    <a href="/media/resumes/Satyam_Singh___Full_Stack___Resume_May_2024_7VQdBdr.pdf" class="btn btn-outline-primary" target="_blank">📄 View Resume (PDF)</a>
+  </div>
+</div>
+
 
 {% endblock %}

@@ -177,9 +177,6 @@ def parse_job_detail(job_detail_raw, job):
 
 
 
-
-
-
 def scrape_linkedin_jobs(job_title, location, max_jobs=None):
     jobs_html = call_linkedin_job_list_api(job_title=job_title, location=location)
     linkedin_jobs = parse_linkedin_job_openings(jobs_html)

@@ -6,34 +6,6 @@
     <h1><i class="bi bi-list-ul"></i> Job Listings</h1>
     <p class="lead">Discover your next career opportunity for <b>{{ job_title }} </b>in <b>{{ job_location}}</b></p>
     
-    <!-- Search and Filter Bar -->
-    <!-- <div class="card mb-4" >
-      <div class="card-body">
-        <div class="row g-3">
-          <div class="col-md-4">
-            <input type="text" class="form-control" placeholder="Search jobs..." id="jobSearch">
-          </div>
-          <div class="col-md-3">
-            <select class="form-select" id="jobType">
-              <option value="">All Types</option>
-              <option value="full-time">Full-time</option>
-              <option value="part-time">Part-time</option>
-              <option value="contract">Contract</option>
-              <option value="remote">Remote</option>
-            </select>
-          </div>
-          <div class="col-md-3">
-            <input type="text" class="form-control" placeholder="Location" id="location">
-          </div>
-          <div class="col-md-2">
-            <button class="btn btn-primary w-100" onclick="filterJobs()">
-              <i class="bi bi-funnel"></i> Filter
-            </button>
-          </div>
-        </div>
-      </div>
-    </div> -->
-
     <!-- Job Listings -->
     <div class="row" id="jobListings">
       {% for job in jobs %}

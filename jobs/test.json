@@ -1,0 +1,2092 @@
+{
+   "noOfJobs": 3871,
+   "clusters": {
+      "salaryRange": [
+         {
+            "id": "0to3",
+            "count": 238,
+            "label": "0-3 Lakhs"
+         },
+         {
+            "id": "3to6",
+            "count": 3040,
+            "label": "3-6 Lakhs"
+         },
+         {
+            "id": "6to10",
+            "count": 3302,
+            "label": "6-10 Lakhs"
+         },
+         {
+            "id": "10to15",
+            "count": 740,
+            "label": "10-15 Lakhs"
+         },
+         {
+            "id": "15to25",
+            "count": 269,
+            "label": "15-25 Lakhs"
+         },
+         {
+            "id": "25to50",
+            "count": 124,
+            "label": "25-50 Lakhs"
+         },
+         {
+            "id": "50to75",
+            "count": 24,
+            "label": "50-75 Lakhs"
+         },
+         {
+            "id": "75to100",
+            "count": 1,
+            "label": "75-100 Lakhs"
+         }
+      ],
+      "promotedJobs": [
+         {
+            "id": "091025911933"
+         },
+         {
+            "id": "130925000066"
+         },
+         {
+            "id": "300725000267"
+         },
+         {
+            "id": "120925027777"
+         },
+         {
+            "id": "120925027481"
+         }
+      ],
+      "wfhType": [
+         {
+            "id": "0",
+            "count": 3774,
+            "label": "Work from office"
+         },
+         {
+            "id": "3",
+            "count": 88,
+            "label": "Hybrid"
+         },
+         {
+            "id": "2",
+            "count": 9,
+            "label": "Remote"
+         }
+      ],
+      "topGroupId": [
+         {
+            "id": "10476",
+            "count": 1267,
+            "label": "Accenture"
+         },
+         {
+            "id": "41608",
+            "count": 157,
+            "label": "Wipro"
+         },
+         {
+            "id": "13832",
+            "count": 43,
+            "label": "Infosys"
+         },
+         {
+            "id": "240936",
+            "count": 42,
+            "label": "JPMorgan Chase Bank"
+         },
+         {
+            "id": "4619011",
+            "count": 29,
+            "label": "Photon"
+         },
+         {
+            "id": "19288",
+            "count": 24,
+            "label": "IBM"
+         },
+         {
+            "id": "356782",
+            "count": 23,
+            "label": "Qualcomm"
+         },
+         {
+            "id": "255614",
+            "count": 11,
+            "label": "Google"
+         },
+         {
+            "id": "1288",
+            "count": 9,
+            "label": "Capgemini"
+         },
+         {
+            "id": "4156",
+            "count": 7,
+            "label": "Cognizant"
+         },
+         {
+            "id": "164080",
+            "count": 6,
+            "label": "Hsbc"
+         },
+         {
+            "id": "227722",
+            "count": 6,
+            "label": "Yash Technologies"
+         },
+         {
+            "id": "4610215",
+            "count": 6,
+            "label": "Merck Sharp & Dohme (MSD)"
+         },
+         {
+            "id": "18850",
+            "count": 5,
+            "label": "Oracle"
+         },
+         {
+            "id": "224154",
+            "count": 5,
+            "label": "Deloitte Consulting"
+         }
+      ],
+      "stipend": [
+         {
+            "id": "unpaid",
+            "count": 13,
+            "label": "Unpaid"
+         }
+      ],
+      "employement": [
+         {
+            "id": "1",
+            "count": 3462,
+            "label": "Company Jobs"
+         },
+         {
+            "id": "2",
+            "count": 409,
+            "label": "Consultant Jobs"
+         }
+      ],
+      "featuredCompanies": [
+         {
+            "id": "1354",
+            "count": 1,
+            "label": "Virtusa",
+            "url": "/job-listings-hiring-for-an-immediate-genai-developers-virtusa-hyderabad-pune-bengaluru-2-to-5-years-100925014938"
+         },
+         {
+            "id": "7053",
+            "count": 9,
+            "label": "Capgemini",
+            "url": "/capgemini-jobs-careers-649?keyword=python+developer&location=hyderabad&src=fcc&experience=3&companyId=7053"
+         }
+      ],
+      "business_size": [
+         {
+            "id": "213",
+            "count": 1738,
+            "label": "Foreign MNC"
+         },
+         {
+            "id": "211",
+            "count": 264,
+            "label": "Corporate"
+         },
+         {
+            "id": "217",
+            "count": 263,
+            "label": "Indian MNC"
+         },
+         {
+            "id": "62",
+            "count": 84,
+            "label": "Startup"
+         }
+      ],
+      "citiesGid": [
+         {
+            "id": "17",
+            "count": 3871,
+            "label": "Hyderabad"
+         },
+         {
+            "id": "97",
+            "count": 643,
+            "label": "Bengaluru"
+         },
+         {
+            "id": "183",
+            "count": 517,
+            "label": "Chennai"
+         },
+         {
+            "id": "9509",
+            "count": 487,
+            "label": "Mumbai (All Areas)"
+         },
+         {
+            "id": "134",
+            "count": 476,
+            "label": "Mumbai"
+         },
+         {
+            "id": "139",
+            "count": 469,
+            "label": "Pune"
+         },
+         {
+            "id": "9508",
+            "count": 445,
+            "label": "Delhi / NCR"
+         },
+         {
+            "id": "232",
+            "count": 404,
+            "label": "Kolkata"
+         },
+         {
+            "id": "6",
+            "count": 392,
+            "label": "New Delhi"
+         },
+         {
+            "id": "51",
+            "count": 31,
+            "label": "Ahmedabad"
+         },
+         {
+            "id": "73",
+            "count": 24,
+            "label": "Gurugram"
+         },
+         {
+            "id": "220",
+            "count": 17,
+            "label": "Noida"
+         },
+         {
+            "id": "184",
+            "count": 10,
+            "label": "Coimbatore"
+         },
+         {
+            "id": "213",
+            "count": 6,
+            "label": "Ghaziabad"
+         },
+         {
+            "id": "350",
+            "count": 6,
+            "label": "Greater Noida"
+         },
+         {
+            "id": "21",
+            "count": 4,
+            "label": "Nizamabad"
+         },
+         {
+            "id": "305",
+            "count": 4,
+            "label": "Panchkula"
+         },
+         {
+            "id": "125",
+            "count": 3,
+            "label": "Indore"
+         },
+         {
+            "id": "167",
+            "count": 3,
+            "label": "Mohali"
+         },
+         {
+            "id": "27",
+            "count": 3,
+            "label": "Warangal"
+         },
+         {
+            "id": "4",
+            "count": 3,
+            "label": "Chandigarh"
+         },
+         {
+            "id": "106",
+            "count": 2,
+            "label": "Mysuru"
+         },
+         {
+            "id": "109",
+            "count": 2,
+            "label": "Kozhikode"
+         },
+         {
+            "id": "120",
+            "count": 2,
+            "label": "Thiruvananthapuram"
+         },
+         {
+            "id": "136",
+            "count": 2,
+            "label": "Nagpur"
+         }
+      ],
+      "functionalAreaGid": [
+         {
+            "id": "5",
+            "count": 3610,
+            "label": "Engineering - Software & QA"
+         },
+         {
+            "id": "3",
+            "count": 112,
+            "label": "Data Science & Analytics"
+         },
+         {
+            "id": "4",
+            "count": 21,
+            "label": "Engineering - Hardware & Networks"
+         },
+         {
+            "id": "8",
+            "count": 21,
+            "label": "IT & Information Security"
+         },
+         {
+            "id": "19",
+            "count": 17,
+            "label": "Consulting"
+         },
+         {
+            "id": "36",
+            "count": 16,
+            "label": "Teaching & Training"
+         },
+         {
+            "id": "37",
+            "count": 15,
+            "label": "Other"
+         },
+         {
+            "id": "30",
+            "count": 11,
+            "label": "Research & Development"
+         },
+         {
+            "id": "20",
+            "count": 7,
+            "label": "Content, Editorial & Journalism"
+         },
+         {
+            "id": "7",
+            "count": 6,
+            "label": "Human Resources"
+         },
+         {
+            "id": "11",
+            "count": 6,
+            "label": "Production, Manufacturing & Engineering"
+         },
+         {
+            "id": "12",
+            "count": 6,
+            "label": "Project & Program Management"
+         },
+         {
+            "id": "2",
+            "count": 5,
+            "label": "Customer Success, Service & Operations"
+         },
+         {
+            "id": "15",
+            "count": 4,
+            "label": "UX, Design & Architecture"
+         },
+         {
+            "id": "1",
+            "count": 2,
+            "label": "BFSI, Investments & Trading"
+         }
+      ],
+      "internshipDuration": [
+         {
+            "id": "3",
+            "count": 6,
+            "label": "3 Months"
+         },
+         {
+            "id": "6",
+            "count": 1,
+            "label": "6 Months"
+         },
+         {
+            "id": "-1",
+            "count": 6,
+            "label": "Flexible"
+         }
+      ],
+      "ugCourseGid": [
+         {
+            "id": "9502",
+            "count": 2134,
+            "label": "Any Graduate"
+         },
+         {
+            "id": "12",
+            "count": 1747,
+            "label": "B.Tech/B.E."
+         },
+         {
+            "id": "4",
+            "count": 68,
+            "label": "BCA"
+         },
+         {
+            "id": "11",
+            "count": 57,
+            "label": "B.Sc"
+         },
+         {
+            "id": "15",
+            "count": 22,
+            "label": "Diploma"
+         },
+         {
+            "id": "6",
+            "count": 8,
+            "label": "B.Com"
+         },
+         {
+            "id": "9501",
+            "count": 5,
+            "label": "Graduation Not Required"
+         },
+         {
+            "id": "2",
+            "count": 4,
+            "label": "B.A"
+         },
+         {
+            "id": "5",
+            "count": 3,
+            "label": "B.B.A/ B.M.S"
+         },
+         {
+            "id": "3",
+            "count": 2,
+            "label": "B.Arch"
+         },
+         {
+            "id": "52",
+            "count": 2,
+            "label": "Bachelor of Science (B.Sc.) in Business Economics"
+         },
+         {
+            "id": "7",
+            "count": 1,
+            "label": "B.Ed"
+         }
+      ],
+      "glbl_RoleCat": [
+         {
+            "id": "1028",
+            "count": 3118,
+            "label": "Software Development"
+         },
+         {
+            "id": "1027",
+            "count": 222,
+            "label": "Quality Assurance and Testing"
+         },
+         {
+            "id": "1025",
+            "count": 211,
+            "label": "DBA / Data warehousing"
+         },
+         {
+            "id": "1019",
+            "count": 73,
+            "label": "Data Science & Machine Learning"
+         },
+         {
+            "id": "1026",
+            "count": 59,
+            "label": "DevOps"
+         },
+         {
+            "id": "1018",
+            "count": 32,
+            "label": "Business Intelligence & Analytics"
+         },
+         {
+            "id": "1082",
+            "count": 15,
+            "label": "IT Consulting"
+         },
+         {
+            "id": "1167",
+            "count": 15,
+            "label": "Other"
+         },
+         {
+            "id": "1022",
+            "count": 11,
+            "label": "IT Network"
+         },
+         {
+            "id": "1021",
+            "count": 10,
+            "label": "Hardware"
+         }
+      ],
+      "pgCourseGid": [
+         {
+            "id": "9511",
+            "count": 3421,
+            "label": "Any Postgraduate"
+         },
+         {
+            "id": "12",
+            "count": 147,
+            "label": "M.Tech"
+         },
+         {
+            "id": "14",
+            "count": 117,
+            "label": "MCA"
+         },
+         {
+            "id": "11",
+            "count": 48,
+            "label": "MS/M.Sc(Science)"
+         },
+         {
+            "id": "9510",
+            "count": 44,
+            "label": "Post Graduation Not Required"
+         },
+         {
+            "id": "5",
+            "count": 21,
+            "label": "LLM"
+         },
+         {
+            "id": "13",
+            "count": 13,
+            "label": "MBA/PGDM"
+         },
+         {
+            "id": "15",
+            "count": 4,
+            "label": "Medical-MS/MD"
+         },
+         {
+            "id": "1",
+            "count": 3,
+            "label": "CA"
+         },
+         {
+            "id": "6",
+            "count": 2,
+            "label": "M.A"
+         },
+         {
+            "id": "8",
+            "count": 2,
+            "label": "M.Com"
+         },
+         {
+            "id": "90",
+            "count": 2,
+            "label": "Master in IT Management"
+         }
+      ],
+      "industryTypeGid": [
+         {
+            "id": "109",
+            "count": 2615,
+            "label": "IT Services & Consulting"
+         },
+         {
+            "id": "127",
+            "count": 345,
+            "label": "Recruitment / Staffing"
+         },
+         {
+            "id": "110",
+            "count": 153,
+            "label": "Software Product"
+         },
+         {
+            "id": "113",
+            "count": 87,
+            "label": "Financial Services"
+         },
+         {
+            "id": "108",
+            "count": 73,
+            "label": "Internet"
+         },
+         {
+            "id": "132",
+            "count": 71,
+            "label": "Pharmaceutical & Life Sciences"
+         },
+         {
+            "id": "128",
+            "count": 64,
+            "label": "Biotechnology"
+         },
+         {
+            "id": "133",
+            "count": 48,
+            "label": "Education / Training"
+         },
+         {
+            "id": "126",
+            "count": 47,
+            "label": "Management Consulting"
+         },
+         {
+            "id": "131",
+            "count": 31,
+            "label": "Medical Services / Hospital"
+         },
+         {
+            "id": "172",
+            "count": 28,
+            "label": "Advertising & Marketing"
+         },
+         {
+            "id": "134",
+            "count": 21,
+            "label": "E-Learning / EdTech"
+         },
+         {
+            "id": "102",
+            "count": 18,
+            "label": "BPM / BPO"
+         },
+         {
+            "id": "103",
+            "count": 18,
+            "label": "Electronic Components / Semiconductors"
+         },
+         {
+            "id": "112",
+            "count": 16,
+            "label": "Banking"
+         }
+      ]
+   },
+   "jobDetails": [
+      {
+         "title": "Python Developer ( Bengaluru, Hyderabad, Pune)",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+         "jobId": "140325007865",
+         "currency": "INR",
+         "footerPlaceholderLabel": "11 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Infosys",
+         "isSaved": false,
+         "tagsAndSkills": "Python,Django,Flask,Development,Python Development",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-8 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad, Chandigarh, Bengaluru"
+            }
+         ],
+         "companyId": 410527,
+         "jdURL": "/job-listings-python-developer-bengaluru-hyderabad-pune-infosys-chandigarh-hyderabad-bengaluru-3-to-8-years-140325007865",
+         "staticUrl": "infosys-jobs-careers-11244",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 45038,
+            "AggregateRating": "3.5",
+            "Title": "Infosys Reviews by Employees"
+         },
+         "jobDescription": "MCA,MTech,Bachelor of Engineering,BCA,BSc,BTech <br><br>Preferred Skills: Technology->Machine Learning->Python <br><br>Skills Required:  . Strong proficiency in Python x. <br><br>Experience with at least one Python web framework (Django,Flask,etc.)<br><br>Experience with unit testing frameworks like pytest or unittest",
+         "showMultipleApply": false,
+         "groupId": 13832,
+         "isTopGroup": 0,
+         "createdDate": 1759236202172,
+         "brandingTags": [
+            {
+               "id": "1",
+               "label": "women"
+            }
+         ],
+         "exclusive": false,
+         "diversityTagText": "Prefers women",
+         "mode": "jp",
+         "board": "1",
+         "vacancy": 900,
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-8 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "8",
+         "saved": false
+      },
+      {
+         "title": "Python Developer-US shift-Full time",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/2900612.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/2900612.gif",
+         "jobId": "081025011584",
+         "currency": "INR",
+         "footerPlaceholderLabel": "4 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Platinus Technologies",
+         "isSaved": false,
+         "tagsAndSkills": "Django,AWS,Python,GCP,React.Js",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-6 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad(Begumpet)"
+            }
+         ],
+         "companyId": 459817,
+         "jdURL": "/job-listings-python-developer-us-shift-full-time-platinus-technologies-hyderabad-3-to-6-years-081025011584",
+         "staticUrl": "platinus-technologies-jobs-careers-459817",
+         "jobDescription": "Build and manage data pipelines for real-time and batch processing <br><br>Preferred Qualifications <br><br> 3+ years of experience in Python development <br><br>Prior experience with LLM integration and prompt engineering <br><br>Experience with automation tools for browser interaction <br><br>Previous experience with data pipeline architectures and ETL processes",
+         "showMultipleApply": false,
+         "groupId": 2900612,
+         "isTopGroup": 0,
+         "createdDate": 1759900373737,
+         "hiringFor": "Platinus Technologies Pvt Ltd",
+         "consultant": true,
+         "hideClientName": false,
+         "mode": "jp",
+         "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/2900612.gif",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-6 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "6",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/10936768.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/10936768.gif",
+         "jobId": "140825022023",
+         "currency": "INR",
+         "footerPlaceholderLabel": "11 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Jobsmill",
+         "isSaved": false,
+         "tagsAndSkills": "Software Engineering,Python Development,Python,Engineering,Software,Development",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-3 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "3-8 Lacs PA"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 124215408,
+         "jdURL": "/job-listings-python-developer-jobsmill-business-solutions-private-limited-hyderabad-0-to-3-years-140825022023",
+         "staticUrl": "jobsmill-jobs-careers-124215408",
+         "jobDescription": "Require Python Developers for our Client\n\nExp: 0-3 years\nLocation: Hyderabad\n\nPing us on whatsapp on 7093357755 , we will get back to you.\n\nRegards\nRam\n7093357755",
+         "showMultipleApply": false,
+         "groupId": 10936768,
+         "isTopGroup": 0,
+         "createdDate": 1759308954861,
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 300000,
+            "maximumSalary": 800000,
+            "currency": "INR",
+            "hideSalary": false,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-3 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "3",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/10883366.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/10883366.gif",
+         "jobId": "300925020228",
+         "currency": "INR",
+         "footerPlaceholderLabel": "12 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "PatternLab.AI",
+         "isSaved": false,
+         "tagsAndSkills": "FastAPI,MongoDB,Python,Ci Cd Pipeline,Docker,Github,Pandas,AWS",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "2-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 124255882,
+         "jdURL": "/job-listings-python-developer-patternlab-ai-hyderabad-2-to-5-years-300925020228",
+         "staticUrl": "gowell-communications-jobs-careers-124255882",
+         "jobDescription": "Required Skills <br><br>Preferred Qualifications (Nice to Have) <br><br> hands-on experience with Python Programming and logical problem-solving<br><br>Experience with Pandas for data manipulation<br><br>Experience with pytest,unit testing for function scripts. <br><br>Experience with NoSQL databases (e.g.,MongoDB,SQL)",
+         "showMultipleApply": false,
+         "groupId": 10883366,
+         "isTopGroup": 0,
+         "createdDate": 1759223469096,
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "2-5 Yrs",
+         "minimumExperience": "2",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/11566566.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/11566566.gif",
+         "jobId": "140225501883",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Clerro Technologies",
+         "isSaved": false,
+         "tagsAndSkills": "css,jquery,sql,docker,git,postgresql,linux,oops",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 124626230,
+         "jdURL": "/job-listings-python-developer-clerro-technologies-hyderabad-0-to-5-years-140225501883",
+         "staticUrl": "clerro-technologies-jobs-careers-124626230",
+         "jobDescription": "Bachelor s degree in Computer Science or a related field . .",
+         "showMultipleApply": false,
+         "groupId": 11566566,
+         "isTopGroup": 0,
+         "createdDate": 1739530565000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-5 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Software Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4301876.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4301876.gif",
+         "jobId": "101025015585",
+         "currency": "INR",
+         "footerPlaceholderLabel": "2 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Fabric",
+         "isSaved": false,
+         "tagsAndSkills": "Python Developer,Django,Flask,Server-side Developer,API Integration,PostgreSQL,Backend Engineer,Python Backend Developer",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-8 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "15-25 Lacs PA"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad, Pune"
+            }
+         ],
+         "companyId": 124577260,
+         "jdURL": "/job-listings-python-software-developer-fabric-hyderabad-pune-3-to-8-years-101025015585",
+         "staticUrl": "fabric-jobs-careers-4529342",
+         "jobDescription": "Must Have Skills <br><br>We are looking for a skilled Python Developer with hands-on experience in backend frameworks such as Django,Flask,or FastAPI.The role involves developing,maintaining,and optimizing robust server-side logic to ensure high performance and responsiveness to front-end requests<br><br>Experience with databases and AWS cloud services is essential. Key Responsibilities",
+         "showMultipleApply": false,
+         "groupId": 4301876,
+         "isTopGroup": 0,
+         "createdDate": 1760078934748,
+         "hiringFor": "Fission Labs",
+         "consultant": true,
+         "hideClientName": false,
+         "mode": "jp",
+         "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/4301876.gif",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 1500000,
+            "maximumSalary": 2500000,
+            "currency": "INR",
+            "hideSalary": false,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-8 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "8",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/7654591.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/7654591.gif",
+         "jobId": "140725503018",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Virtue Software Technologies",
+         "isSaved": false,
+         "tagsAndSkills": "continuous integration,css,ci/cd,artificial intelligence,docker,react.js,tensorflow,owasp zap",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-4 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 123634003,
+         "jdURL": "/job-listings-python-developer-virtue-software-technologies-private-limited-hyderabad-0-to-4-years-140725503018",
+         "staticUrl": "virtue-technologies-jobs-careers-123634003",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/virtue-software-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 3,
+            "AggregateRating": "3.2",
+            "Title": "Virtue Software Technologies Reviews by Employees"
+         },
+         "jobDescription": " . Job Requirement . <br><br>Required Skills:  . Strong foundation in . Python programming . <br><br>Exposure to . security testing tools . (e . g . .,OWASP ZAP,Burp Suite,Nikto,Nmap) . Understanding of . AI / ML concepts . or experience integrating with AI APIs (OpenAI,TensorFlow,etc . )",
+         "showMultipleApply": false,
+         "groupId": 7654591,
+         "isTopGroup": 0,
+         "createdDate": 1752495995000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-4 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "4",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/1706856.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/1706856.gif",
+         "jobId": "121124502854",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Appzlogic",
+         "isSaved": false,
+         "tagsAndSkills": "python,css,c,software testing,natural language processing,python development,machine learning,artificial intelligence",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-3 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad, Kolkata, Mumbai, New Delhi, Pune, Chennai, Bengaluru"
+            }
+         ],
+         "companyId": 5451728,
+         "jdURL": "/job-listings-python-developer-appzlogic-mobility-solutions-pvt-ltd-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-0-to-3-years-121124502854",
+         "staticUrl": "appzlogic-jobs-careers-2243532",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/appzlogic-mobility-solutions-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 39,
+            "AggregateRating": "3.3",
+            "Title": "Appzlogic Mobility Solutions Reviews by Employees"
+         },
+         "jobDescription": "Appzlogic Mobility Solutions Pvt Ltd is looking for Python Developer to join our dynamic team and embark on a rewarding career journey.  <ol> <li> Coordinating with development teams to determine application requirements.  </li> <li> Writing scalable code using Python programming language.  </li> <li> Testing and debugging applications.  </li> <li> Developing back-end components.  </li> <li> Integrating user-facing elements using server-side logic.  </li> <li> Assessing and prioritizing client feature requests.  </li> <li> Integrating data storage solutions.  </li> <li> Reprogramming existing databases to improve functionality.  </li> <li> Developing digital tools to monitor online traffic.  </li> <li> Write effective, scalable code  </li> <li> Develop back-end components to improve responsiveness and overall performance  </li> <li> Integrate user-facing elements into applications  </li> <li> Test and debug programs  </li> <li> Improve functionality of existing systems  </li> <li> Implement security and data protection solutions  </li> <li> Assess and prioritize feature requests  </li> <li> Coordinate with internal teams to understand user requirements and provide technical solutions.  </li>  </ol>",
+         "showMultipleApply": false,
+         "groupId": 1706856,
+         "isTopGroup": 0,
+         "createdDate": 1731411711000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-3 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "3",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/3835862.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/3835862.gif",
+         "jobId": "171024011456",
+         "currency": "INR",
+         "footerPlaceholderLabel": "13 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Persistent",
+         "isSaved": false,
+         "tagsAndSkills": "python development,css,do,bootstrap,jquery,healthcare,sql,git",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-7 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 5929,
+         "jdURL": "/job-listings-python-developer-persistent-systems-limited-hyderabad-3-to-7-years-171024011456",
+         "staticUrl": "persistent-jobs-careers-5929",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/persistent-systems-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 4678,
+            "AggregateRating": "3.6",
+            "Title": "Persistent Systems Reviews by Employees"
+         },
+         "jobDescription": "We invite applications from all qualified individuals,including those with disabilities,and regardless of gender or gender preference<br><br>Expertise You?ll Bring. A Bachelor of Science degree in Computer Science,Engineering or relevant field. Work experience as a Python Developer. .",
+         "showMultipleApply": false,
+         "groupId": 3835862,
+         "isTopGroup": 0,
+         "createdDate": 1759118333742,
+         "brandingTags": [
+            {
+               "id": "1",
+               "label": "women"
+            }
+         ],
+         "exclusive": false,
+         "diversityTagText": "Prefers women",
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-7 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "7",
+         "saved": false
+      },
+      {
+         "title": "Python Developer -ENG - Infosys@ PAN India",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+         "jobId": "090625015061",
+         "currency": "INR",
+         "footerPlaceholderLabel": "12 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Infosys",
+         "isSaved": false,
+         "tagsAndSkills": "Django,Python Development,Python,Django Framework,Framework,Pan,Development",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-8 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hybrid - Hyderabad, Chennai, Bengaluru"
+            }
+         ],
+         "companyId": 410527,
+         "jdURL": "/job-listings-python-developer-eng-infosys-pan-india-infosys-hyderabad-chennai-bengaluru-3-to-8-years-090625015061",
+         "staticUrl": "infosys-jobs-careers-11244",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 45038,
+            "AggregateRating": "3.5",
+            "Title": "Infosys Reviews by Employees"
+         },
+         "jobDescription": "Preferred Skills: Technology->Machine Learning->Python",
+         "showMultipleApply": false,
+         "groupId": 13832,
+         "isTopGroup": 0,
+         "createdDate": 1759210728041,
+         "mode": "jp",
+         "board": "1",
+         "vacancy": 2000,
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-8 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "8",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/11978085.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/11978085.gif",
+         "jobId": "081025501372",
+         "currency": "INR",
+         "footerPlaceholderLabel": "3 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Navariti",
+         "isSaved": false,
+         "tagsAndSkills": "Backend,Embedded systems,Web technologies,Debugging,Cloud,Developer,Troubleshooting,Python",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-4 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 125135865,
+         "jdURL": "/job-listings-python-developer-navariti-hyderabad-0-to-4-years-081025501372",
+         "staticUrl": "navariti-jobs-careers-125135865",
+         "jobDescription": "Experience with APIs,MQTT / WebSockets,and IoT data integration . Strong debugging and troubleshooting skills . Startup mindset adaptable,fast learner,and proactive",
+         "showMultipleApply": false,
+         "groupId": 11978085,
+         "isTopGroup": 0,
+         "createdDate": 1759926909000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-4 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "4",
+         "saved": false
+      },
+      {
+         "title": "Python Developer - Third Party payroll",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/340662.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/340662.gif",
+         "jobId": "011025503016",
+         "currency": "INR",
+         "footerPlaceholderLabel": "10 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Crisil",
+         "isSaved": false,
+         "tagsAndSkills": "Payroll,spark,Python,Python Development,Third party,Development",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "2-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 1269626,
+         "jdURL": "/job-listings-python-developer-third-party-payroll-crisil-hyderabad-2-to-5-years-011025503016",
+         "staticUrl": "crisil-jobs-careers-4114",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/crisil-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 1801,
+            "AggregateRating": "3.5",
+            "Title": "Crisil Reviews by Employees"
+         },
+         "jobDescription": "Coordinate with internal teams to understand user requirements and provide technical solutions. Disclaimer: This job description has been sourced from a public domain and may have been modified by Naukri.com to improve clarity for our users",
+         "showMultipleApply": false,
+         "groupId": 340662,
+         "isTopGroup": 0,
+         "createdDate": 1759319680000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "2-5 Yrs",
+         "minimumExperience": "2",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer - Third Party payroll",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/340662.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/340662.gif",
+         "jobId": "300925021189",
+         "currency": "INR",
+         "footerPlaceholderLabel": "12 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Crisil",
+         "isSaved": false,
+         "tagsAndSkills": "rest,python,css,natural language processing,python development,numpy,machine learning,javascript",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "2-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 4114,
+         "jdURL": "/job-listings-python-developer-third-party-payroll-crisil-limited-hyderabad-2-to-5-years-300925021189",
+         "staticUrl": "crisil-jobs-careers-4114",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/crisil-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 1801,
+            "AggregateRating": "3.5",
+            "Title": "Crisil Reviews by Employees"
+         },
+         "jobDescription": "<p>\u00a0</p> <p>i am looking for java resource for model infinity project that is suitable for professionals with 2-5 years of experince and a strong in python, spark\u00a0</p>",
+         "showMultipleApply": false,
+         "groupId": 340662,
+         "isTopGroup": 0,
+         "createdDate": 1759225701134,
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "2-5 Yrs",
+         "minimumExperience": "2",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Senior Python Developer/Senior Software Engineer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/9223485.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/9223485.gif",
+         "jobId": "220125501234",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Exponential Ai Software Services",
+         "isSaved": false,
+         "tagsAndSkills": "Computer science,continuous integration,Backend,Django,devops,Debugging,MongoDB,test driven development",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 124517218,
+         "jdURL": "/job-listings-senior-python-developer-senior-software-engineer-exponential-ai-hyderabad-3-to-5-years-220125501234",
+         "staticUrl": "exponential-ai-services-jobs-careers-124517218",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/exponential-machine-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 3,
+            "AggregateRating": "4.9",
+            "Title": "Exponential Machine Reviews by Employees"
+         },
+         "jobDescription": " Additional skills expected:  . Good written and communication skills,Knowledge in working with ELK stack and MongoDB",
+         "showMultipleApply": false,
+         "groupId": 9223485,
+         "isTopGroup": 0,
+         "createdDate": 1737544881000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-5 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/7459903.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/7459903.gif",
+         "jobId": "020725928212",
+         "currency": "INR",
+         "footerPlaceholderLabel": "5 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Prudent Globaltech Solutions",
+         "isSaved": false,
+         "tagsAndSkills": "golang,api,python,django,db,continuous integration,css,ci/cd",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 5986572,
+         "jdURL": "/job-listings-python-developer-prudent-globaltech-solutions-private-limited-hyderabad-3-to-5-years-020725928212",
+         "staticUrl": "prudent-globaltech-solutions-jobs-careers-4874162",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/prudent-globaltech-solutions-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 4,
+            "AggregateRating": "3.6",
+            "Title": "Prudent Globaltech Solutions Reviews by Employees"
+         },
+         "jobDescription": "<div>Backend skills</div><ul><li>Develop and maintain web applications using the Django framework.</li><li>Excellent DB knowledge </li><li>Write clean, efficient, and well-documented code.</li><li>Collaborate with cross-functional teams to identify and solve complex problems.</li><li>3 to 5 years of experience, demonstrating proficiency in Python and Go, along with a firm grasp of OOP principles and practice</li><li>3 to 5 years of experience with database technologies such as PostgreSQL, MySQL, or MongoDB.</li><li>3 to 5 years of experience in development with Django, ORMs, and PostgreSQL.</li><li>Proficient in API development (RESTful Services), middleware, Django Customizations, Jinja2 templating </li><li>hands-on experience in HTML5/CSS3, </li><li>familiarity with Angular is a plus.</li><li>3+ years of experience with GraphQL and Elasticsearch.</li><li>Familiarity with Python asynchronous programming, Celery, and related technologies; experience in RESTful API integrations.</li><li>Experience in application authentication processes,</li><li>Familiarity with Flask and FastAPI to enhance web development skills.</li><li>Familiarity with version control systems (e.g., Git) and CI/CD pipelines.</li><li>Knowledge of containerization technologies such as Docker.</li><li>Strong understanding of Agile software development methodologies.</li><li>Ability to debug complex functional and performance issues</li></ul><div><br /></div>",
+         "showMultipleApply": false,
+         "groupId": 7459903,
+         "isTopGroup": 0,
+         "createdDate": 1759816565083,
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-5 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "jobId": "270323502562",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Fusion Plus Solutions Inc",
+         "isSaved": false,
+         "tagsAndSkills": "Product management,Performance tuning,MVVM,Agile,JSON,MVC,Android SDK,Object oriented programming",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 123657999,
+         "jdURL": "/job-listings-python-developer-fusion-plus-solutions-inc-hyderabad-0-to-5-years-270323502562",
+         "staticUrl": "fusion-plus-solutions-jobs-careers-6594490",
+         "jobDescription": "Experience in development and maintenance of Android applications<br><br>Experience with different architectures like MVC,MVVM etc<br><br> Should have good understanding of Object oriented programming and design pattern<br><br>Experience with Java / Kotlin,Android SDK,NDK . <br><br>Experience with JSON concepts and REST APIs .",
+         "showMultipleApply": false,
+         "groupId": 4755161,
+         "isTopGroup": 0,
+         "createdDate": 1679936823000,
+         "consultant": true,
+         "hideClientName": false,
+         "mode": "crawled",
+         "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-5 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4619011.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4619011.gif",
+         "jobId": "090925500511",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Photon",
+         "isSaved": false,
+         "tagsAndSkills": "JAX,GCP,Cloud Services,Programming,Transformers,AWS,Python,Cloud",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-8 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad, Kolkata, Mumbai, New Delhi, Pune, Chennai, Bengaluru"
+            }
+         ],
+         "companyId": 1312888,
+         "jdURL": "/job-listings-python-developer-photon-infotech-p-ltd-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-3-to-8-years-090925500511",
+         "staticUrl": "photon-jobs-careers-6946",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/photon-interactive-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 2198,
+            "AggregateRating": "4.1",
+            "Title": "Photon Interactive Reviews by Employees"
+         },
+         "jobDescription": " . Strong Python programming experience (3+ years)<br><br>Experience with Generative AI frameworks such as Hugging Face Transformers,LangChain,OpenAI API,or LLamaIndex<br><br>Experience with LLM fine-tuning prompt engineering,embeddings,or vector databases",
+         "showMultipleApply": false,
+         "groupId": 4619011,
+         "isTopGroup": 0,
+         "createdDate": 1757414144000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-8 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "8",
+         "saved": false
+      },
+      {
+         "title": "Senior Software Developer - Python , Data Engineering",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/3492.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/3492.gif",
+         "jobId": "011025921537",
+         "currency": "INR",
+         "footerPlaceholderLabel": "10 Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "S&P Global Market Intelligence",
+         "isSaved": false,
+         "tagsAndSkills": "algorithms,python,data engineering,computer science,data structures,public cloud,software testing,microsoft azure",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "3-8 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 1773,
+         "jdURL": "/job-listings-senior-software-developer-python-data-engineering-sp-capital-iq-india-pvt-ltd-hyderabad-3-to-8-years-011025921537",
+         "staticUrl": "s-p-global-market-intelligence-jobs-careers-1773",
+         "ambitionBoxData": {
+            "Url": "https://www.ambitionbox.com/reviews/s-and-p-global-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+            "ReviewsCount": 2916,
+            "AggregateRating": "4.0",
+            "Title": "S&P Global Reviews by Employees"
+         },
+         "jobDescription": "Analyze system performance and optimize applications for maximum speed and scalability. What Youll Need:  . 3+ years of proven experience as a Senior Developer with a strong command of Python and data engineering <br><br>Experience developing data pipelines using a variety of tools <br><br>Hands-on experience with public cloud platforms (AWS,Microsoft Azure)",
+         "showMultipleApply": false,
+         "groupId": 3492,
+         "isTopGroup": 0,
+         "createdDate": 1759320639162,
+         "mode": "jp",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "3-8 Yrs",
+         "minimumExperience": "3",
+         "maximumExperience": "8",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "jobId": "140225502280",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Fusion Plus Solutions Inc",
+         "isSaved": false,
+         "tagsAndSkills": "SIDE,HP data protector,Debugging,AWS,Python,Testing,Development,Data",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "0-5 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad"
+            }
+         ],
+         "companyId": 123657999,
+         "jdURL": "/job-listings-python-developer-fusion-plus-solutions-inc-hyderabad-0-to-5-years-140225502280",
+         "staticUrl": "fusion-plus-solutions-jobs-careers-6594490",
+         "jobDescription": "Detailed job description - Skill Set: Proven experience as a Python Developer <br><br>Experience with AWS services",
+         "showMultipleApply": false,
+         "groupId": 4755161,
+         "isTopGroup": 0,
+         "createdDate": 1739534317000,
+         "consultant": true,
+         "hideClientName": false,
+         "mode": "crawled",
+         "clientLogo": "https://img.naukimg.com/logo_images/groups/v1/4755161.gif",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "0-5 Yrs",
+         "minimumExperience": "0",
+         "maximumExperience": "5",
+         "saved": false
+      },
+      {
+         "title": "Python Developer",
+         "logoPath": "https://img.naukimg.com/logo_images/groups/v1/10434956.gif",
+         "logoPathV3": "https://img.naukimg.com/logo_images/groups/v1/10434956.gif",
+         "jobId": "280525501795",
+         "currency": "INR",
+         "footerPlaceholderLabel": "30+ Days Ago",
+         "footerPlaceholderColor": "grey",
+         "companyName": "Total Shape",
+         "isSaved": false,
+         "tagsAndSkills": "Backend,Automation,Front end,Web technologies,Social media,Django,Data structures,Troubleshooting",
+         "placeholders": [
+            {
+               "type": "experience",
+               "label": "1-4 Yrs"
+            },
+            {
+               "type": "salary",
+               "label": "Not disclosed"
+            },
+            {
+               "type": "location",
+               "label": "Hyderabad, Kolkata, Mumbai, New Delhi, Pune, Chennai, Bengaluru"
+            }
+         ],
+         "companyId": 124369050,
+         "jdURL": "/job-listings-python-developer-total-shape-kolkata-mumbai-new-delhi-hyderabad-pune-chennai-bengaluru-1-to-4-years-280525501795",
+         "staticUrl": "total-shape-jobs-careers-124369050",
+         "jobDescription": "Location: Work From Home (Remote) . Salary: $1,200 - $1,500 USD / month <br><br>Solid experience in Python development . <br><br>Experience working with APIs and data structures .",
+         "showMultipleApply": false,
+         "groupId": 10434956,
+         "isTopGroup": 0,
+         "createdDate": 1748431711000,
+         "mode": "crawled",
+         "board": "1",
+         "salaryDetail": {
+            "minimumSalary": 0,
+            "maximumSalary": 0,
+            "currency": "INR",
+            "hideSalary": true,
+            "variablePercentage": 0.0
+         },
+         "experienceText": "1-4 Yrs",
+         "minimumExperience": "1",
+         "maximumExperience": "4",
+         "saved": false
+      }
+   ],
+   "fatFooter": [
+      {
+         "tab": "Bangalore",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs In Bangalore",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs-in-bangalore"
+            },
+            {
+               "text": "Software Developer Jobs In Bangalore",
+               "url": "https://www.naukri.com/software-developer-jobs-in-bangalore"
+            },
+            {
+               "text": "Software Engineer Jobs In Bangalore",
+               "url": "https://www.naukri.com/software-engineer-jobs-in-bangalore"
+            },
+            {
+               "text": "Data Analyst Jobs In Bangalore",
+               "url": "https://www.naukri.com/data-analyst-jobs-in-bangalore"
+            },
+            {
+               "text": "Data Scientist Jobs In Bangalore",
+               "url": "https://www.naukri.com/data-scientist-jobs-in-bangalore"
+            },
+            {
+               "text": "System Engineer Jobs In Bangalore",
+               "url": "https://www.naukri.com/system-engineer-jobs-in-bangalore"
+            },
+            {
+               "text": "Technical Lead Jobs In Bangalore",
+               "url": "https://www.naukri.com/technical-lead-jobs-in-bangalore"
+            },
+            {
+               "text": "Consultant Jobs In Bangalore",
+               "url": "https://www.naukri.com/consultant-jobs-in-bangalore"
+            },
+            {
+               "text": "Associate Jobs In Bangalore",
+               "url": "https://www.naukri.com/associate-jobs-in-bangalore"
+            },
+            {
+               "text": "Business Analyst Jobs In Bangalore",
+               "url": "https://www.naukri.com/business-analyst-jobs-in-bangalore"
+            }
+         ]
+      },
+      {
+         "tab": "Delhi NCR",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Software Developer Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/software-developer-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Software Engineer Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/software-engineer-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Data Analyst Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/data-analyst-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Data Scientist Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/data-scientist-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "System Engineer Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/system-engineer-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Technical Lead Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/technical-lead-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Consultant Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/consultant-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Associate Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/associate-jobs-in-delhi-ncr"
+            },
+            {
+               "text": "Business Analyst Jobs In Delhi NCR",
+               "url": "https://www.naukri.com/business-analyst-jobs-in-delhi-ncr"
+            }
+         ]
+      },
+      {
+         "tab": "Hyderabad Secunderabad",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Software Developer Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/software-developer-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Software Engineer Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/software-engineer-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Data Analyst Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/data-analyst-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Data Scientist Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/data-scientist-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "System Engineer Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/system-engineer-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Technical Lead Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/technical-lead-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Consultant Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/consultant-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Associate Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/associate-jobs-in-hyderabad-secunderabad"
+            },
+            {
+               "text": "Business Analyst Jobs In Hyderabad Secunderabad",
+               "url": "https://www.naukri.com/business-analyst-jobs-in-hyderabad-secunderabad"
+            }
+         ]
+      },
+      {
+         "tab": "Mumbai",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs In Mumbai",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs-in-mumbai"
+            },
+            {
+               "text": "Software Developer Jobs In Mumbai",
+               "url": "https://www.naukri.com/software-developer-jobs-in-mumbai"
+            },
+            {
+               "text": "Software Engineer Jobs In Mumbai",
+               "url": "https://www.naukri.com/software-engineer-jobs-in-mumbai"
+            },
+            {
+               "text": "Data Analyst Jobs In Mumbai",
+               "url": "https://www.naukri.com/data-analyst-jobs-in-mumbai"
+            },
+            {
+               "text": "Data Scientist Jobs In Mumbai",
+               "url": "https://www.naukri.com/data-scientist-jobs-in-mumbai"
+            },
+            {
+               "text": "System Engineer Jobs In Mumbai",
+               "url": "https://www.naukri.com/system-engineer-jobs-in-mumbai"
+            },
+            {
+               "text": "Technical Lead Jobs In Mumbai",
+               "url": "https://www.naukri.com/technical-lead-jobs-in-mumbai"
+            },
+            {
+               "text": "Consultant Jobs In Mumbai",
+               "url": "https://www.naukri.com/consultant-jobs-in-mumbai"
+            },
+            {
+               "text": "Associate Jobs In Mumbai",
+               "url": "https://www.naukri.com/associate-jobs-in-mumbai"
+            },
+            {
+               "text": "Business Analyst Jobs In Mumbai",
+               "url": "https://www.naukri.com/business-analyst-jobs-in-mumbai"
+            }
+         ]
+      },
+      {
+         "tab": "Chennai",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs In Chennai",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs-in-chennai"
+            },
+            {
+               "text": "Software Developer Jobs In Chennai",
+               "url": "https://www.naukri.com/software-developer-jobs-in-chennai"
+            },
+            {
+               "text": "Software Engineer Jobs In Chennai",
+               "url": "https://www.naukri.com/software-engineer-jobs-in-chennai"
+            },
+            {
+               "text": "Data Analyst Jobs In Chennai",
+               "url": "https://www.naukri.com/data-analyst-jobs-in-chennai"
+            },
+            {
+               "text": "Data Scientist Jobs In Chennai",
+               "url": "https://www.naukri.com/data-scientist-jobs-in-chennai"
+            },
+            {
+               "text": "System Engineer Jobs In Chennai",
+               "url": "https://www.naukri.com/system-engineer-jobs-in-chennai"
+            },
+            {
+               "text": "Technical Lead Jobs In Chennai",
+               "url": "https://www.naukri.com/technical-lead-jobs-in-chennai"
+            },
+            {
+               "text": "Consultant Jobs In Chennai",
+               "url": "https://www.naukri.com/consultant-jobs-in-chennai"
+            },
+            {
+               "text": "Associate Jobs In Chennai",
+               "url": "https://www.naukri.com/associate-jobs-in-chennai"
+            },
+            {
+               "text": "Business Analyst Jobs In Chennai",
+               "url": "https://www.naukri.com/business-analyst-jobs-in-chennai"
+            }
+         ]
+      },
+      {
+         "tab": "All Jobs",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Python And Django Developer Jobs",
+               "url": "https://www.naukri.com/python-and-django-developer-jobs"
+            },
+            {
+               "text": "Software Developer Jobs",
+               "url": "https://www.naukri.com/software-developer-jobs"
+            },
+            {
+               "text": "Software Engineer Jobs",
+               "url": "https://www.naukri.com/software-engineer-jobs"
+            },
+            {
+               "text": "Data Analyst Jobs",
+               "url": "https://www.naukri.com/data-analyst-jobs"
+            },
+            {
+               "text": "Data Scientist Jobs",
+               "url": "https://www.naukri.com/data-scientist-jobs"
+            },
+            {
+               "text": "System Engineer Jobs",
+               "url": "https://www.naukri.com/system-engineer-jobs"
+            },
+            {
+               "text": "Technical Lead Jobs",
+               "url": "https://www.naukri.com/technical-lead-jobs"
+            },
+            {
+               "text": "Consultant Jobs",
+               "url": "https://www.naukri.com/consultant-jobs"
+            },
+            {
+               "text": "Associate Jobs",
+               "url": "https://www.naukri.com/associate-jobs"
+            },
+            {
+               "text": "Business Analyst Jobs",
+               "url": "https://www.naukri.com/business-analyst-jobs"
+            }
+         ]
+      },
+      {
+         "tab": "Top Companies",
+         "highlight": false,
+         "urlSet": [
+            {
+               "text": "Wipro",
+               "url": "https://www.naukri.com/wipro-overview-41608"
+            },
+            {
+               "text": "Cognizant",
+               "url": "https://www.naukri.com/cognizant-overview-4156"
+            },
+            {
+               "text": "Google",
+               "url": "https://www.naukri.com/google-overview-255614"
+            },
+            {
+               "text": "Infosys",
+               "url": "https://www.naukri.com/infosys-overview-13832"
+            },
+            {
+               "text": "JPMorgan Chase Bank",
+               "url": "https://www.naukri.com/jpmorgan-chase-bank-overview-240936"
+            },
+            {
+               "text": "Accenture",
+               "url": "https://www.naukri.com/accenture-overview-10476"
+            },
+            {
+               "text": "IBM",
+               "url": "https://www.naukri.com/ibm-overview-19288"
+            },
+            {
+               "text": "Qualcomm",
+               "url": "https://www.naukri.com/qualcomm-overview-356782"
+            },
+            {
+               "text": "Photon",
+               "url": "https://www.naukri.com/photon-overview-4619011"
+            },
+            {
+               "text": "Capgemini",
+               "url": "https://www.naukri.com/capgemini-overview-1288"
+            }
+         ]
+      }
+   ],
+   "suggesterModel": {
+      "qparams": {
+         "pFarea": 18
+      }
+   },
+   "seo": {
+      "title": "Python Developer Jobs In Hyderabad - 3871 Python Developer Job Vacancies In Hyderabad - Naukri.com",
+      "descp": "Apply To Python Developer Jobs In Hyderabad On India's No. 1 Job Portal Naukri.com. Explore Latest Python Developer Job Vacancies In Hyderabad Now!"
+   },
+   "bellyFilters": {
+      "positions": [
+         7,
+         10
+      ],
+      "order": [
+         "salaryRange",
+         "topGroupId"
+      ]
+   },
+   "sid": "17602647311619256",
+   "isLoggedIn": false,
+   "variantName": "algo4",
+   "clusterOrder": [
+      "wfhType",
+      "experience",
+      "functionalAreaGid",
+      "salaryRange",
+      "business_size",
+      "roleGid",
+      "glbl_RoleCat",
+      "stipend",
+      "internshipDuration",
+      "ugCourseGid",
+      "employement",
+      "industryTypeGid",
+      "topCompanyId",
+      "topGroupId",
+      "freshness",
+      "citiesGid"
+   ],
+   "internshipSRP": false
+}

@@ -76,6 +76,8 @@ def jobs_list(request):
 
     job_title = user_resume.work_position
     job_location = user_resume.location
+    breakpoint()
+    
     jobs = scrape_linkedin_jobs(job_title=job_title, location=job_location)
     # breakpoint()
     return render(request, 'jobs/list.html', {
@@ -105,37 +107,6 @@ def fetch_job_detail(request):
     }
     )
     
-
-def job_detail_from_query(request):
-    payload_str = request.GET.get('payload')
-    job = {}
-    if payload_str:
-        try:
-            data = json.loads(payload_str)
-            job = data.get('job') or data
-        except Exception:
-            job = {}
-    else:
-        keys = [
-            "opening_link",
-            "discovered_date",
-            "job_description",
-            "years_of_experience",
-            "opening_start_date",
-            "opening_end_date",
-            "target_position",
-            "title",
-            "location",
-            "company",
-            "company_headcount",
-        ]
-        for k in keys:
-            v = request.GET.get(k)
-            if v is not None:
-                job[k] = v
-    if not job.get('title') and job.get('target_position'):
-        job['title'] = job.get('target_position')
-    return render(request, 'jobs/detail.html', {"job": job})
 
 
 @api_view(["POST"]) 
