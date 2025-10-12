@@ -165,7 +165,11 @@ def parse_job_detail(job_detail_raw, job):
     opening_data = {}
     opening_data["discovered_date"] = datetime.now()
     opening_data["job_description"] = data["description"]
-    opening_data["years_of_experience"] = float(data.get("experienceRequirements", {}).get("monthsOfExperience", 0) / 12)
+    opening_data["years_of_experience"] = data.get("experienceRequirements", {})
+    if type(opening_data["years_of_experience"]) == dict:
+        opening_data["years_of_experience"] = float(data.get("experienceRequirements", {}).get("monthsOfExperience", 0) / 12)
+    else:
+        opening_data["years_of_experience"] = 0
     opening_data["opening_start_date"] = data["datePosted"]
     opening_data["opening_end_date"] = data["validThrough"]
     opening_data["target_position"] = data["title"]
