@@ -76,7 +76,6 @@ def jobs_list(request):
 
     job_title = user_resume.work_position
     job_location = user_resume.location
-    breakpoint()
     
     jobs = scrape_linkedin_jobs(job_title=job_title, location=job_location)
     # breakpoint()
